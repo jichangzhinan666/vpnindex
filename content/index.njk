@@ -3,7 +3,7 @@ layout: base.njk
 title: 2027 机场推荐与选购指南：套餐对比与测速资料
 description: 机场推荐先看条件再看名字。本站整理二十一家机场的真实套餐、付款方式、退款写法和测速截图，可以按每月用量直接筛选，也讲清网络代理、VPN 与机场的关系。每个数字都标明来自资料、截图还是计算。
 ---
-{% import "macros.njk" as m %}
+{% import "macros.njk" as m %}{% import "card.njk" as k %}
 {% set rows = brands | needTable(150) %}{% set top = ranking.order | ranked(brands) %}
 {% set solved = discrepancies | kind("resolved") %}{% set pending = discrepancies | kind("open") %}
 <div class="wrap">
@@ -27,24 +27,22 @@ description: 机场推荐先看条件再看名字。本站整理二十一家机�
     </aside>
   </section>
 
+  <section class="band" id="topics" aria-labelledby="h-topics">
+    <h2 id="h-topics" data-src="Q:2027">2027 网络代理精选专题</h2>
+    <p>四个入口，各回答一类问题。品牌名直接通往本站的品牌档案，均为推广合作。</p>
+    <ul class="topics">
+      <li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="13"/><path d="M5 18h26M18 5c4.5 4 6 8.4 6 13s-1.5 9-6 13c-4.5-4-6-8.4-6-13s1.5-9 6-13z"/></svg><h3><a href="/vpn-nodes/">VPN节点</a></h3><p>专线、中转有什么不同，香港、日本、美国的节点怎么挑。</p><p class="names"><a href="/brands/lingdong/">灵动云</a><a href="/brands/flycat/">飞猫云</a><a href="/brands/lightspeed/">光速云</a><a href="/brands/u1s1/">U1S1</a></p><p class="go"><a href="/vpn-nodes/">VPN节点专题 →</a></p></li>
+      <li><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M12 4v28M24 4v28M12 10h12M12 16h12M12 22h12M12 28h12"/></svg><h3><a href="/tizi/">梯子推荐</a></h3><p>按一年预算、设备和每月流量分组，先看便宜在哪里。</p><p class="names"><a href="/brands/onlyrabbit/">唯兔云</a><a href="/brands/dalao/">大佬云</a><a href="/brands/shenxing/">神行加速</a><a href="/brands/wuyou/">无忧连接</a></p><p class="go"><a href="/tizi/">梯子推荐专题 →</a></p></li>
+      <li><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4c1.7 0 2.6 1.8 2.6 4v6.2L32 21v3l-11.4-3.4v6.2l3.2 2.6V32L18 30.4 12.2 32v-2.6l3.2-2.6v-6.2L4 24v-3l11.4-6.8V8c0-2.2.900-4 2.6-4z"/></svg><h3><a href="/airports/">机场推荐</a></h3><p>二十一家的编辑顺序、排序依据，以及前三家各自的短处。</p><p class="names"><a href="/brands/lingdong/">灵动云</a><a href="/brands/twilight/">暮光加速</a><a href="/brands/breezenet/">微风网络</a><a href="/brands/kuajie/">跨界云</a></p><p class="go"><a href="/airports/">机场推荐专题 →</a></p></li>
+      <li><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M15.5 20.5a6 6 0 0 0 8.5 0l5.5-5.5a6 6 0 0 0-8.5-8.5L18.5 9M20.5 15.5a6 6 0 0 0-8.5 0L6.5 21a6 6 0 0 0 8.5 8.5l2.5-2.5"/></svg><h3><a href="/subscription/">机场订阅</a></h3><p>订阅链接怎么工作，Clash 与小火箭能不能用，泄露了怎么办。</p><p class="names"><a href="/brands/ladder/">梯子云</a><a href="/brands/invisible/">隐形人</a><a href="/brands/flashleap/">闪跃</a><a href="/brands/twilight/">暮光加速</a></p><p class="go"><a href="/subscription/">机场订阅专题 →</a></p></li>
+    </ul>
+  </section>
+
   <section class="band" id="compare" aria-labelledby="h-compare">
     <h2 id="h-compare">机场推荐与品牌对比</h2>
     <p data-src="R:20">顺序依据编辑的使用经验，没有测试数据支持；它不代表测速结果，也不是价格高低。上榜品牌都是推广合作。</p>
-    <ul class="picks">{% for r in top.slice(0, 3) %}{% set p = r.b | firstPlan %}
-      <li><p class="kicker" data-src="R:{{ r.rank }}">编辑推荐，第 {{ r.rank }} 位</p>
-        <h3><a href="/brands/{{ r.b.slug }}/">{{ r.b.name }}</a></h3>
-        <dl class="facts" data-src="L{{ p.line }}; ={{ p.prices.month }}/{{ p.gb }}; L{{ r.b.checked.l }}">
-          <div><dt>特点</dt><dd data-src="{{ r.src }}">{{ r.point }}</dd></div>
-          <div><dt>一次最低付款</dt><dd>¥{{ p.prices.month }}，用一个月（{{ p.name }}）</dd></div>
-          <div><dt>流量</dt><dd>每月 {{ p.traffic }}，每 GB 约 ¥{{ (p.prices.month / p.gb) | fixed(3) }}</dd></div>
-          <div><dt>重置</dt><dd data-src="L{{ r.b.rules[0].l }}">{{ r.b.rules[0].v }}</dd></div>
-          <div><dt>官方客户端</dt><dd>{{ r.b | platforms | join("、") }}</dd></div>
-          <div><dt>退款</dt><dd>{{ r.b | refundLabel }}</dd></div>
-          <div><dt>限制</dt><dd data-src="L{{ r.b.notFit.l }}">{{ r.b.notFit.v }}</dd></div>
-          <div><dt>资料</dt><dd>核对于 {{ r.b.checked.v }}，速度未经本站测试</dd></div>
-        </dl>
-        <p class="promo">{{ m.promoLink(r.b, "") }}</p></li>{% endfor %}
-    </ul>
+    <div class="cards three-up">{% for r in top.slice(0, 3) %}{{ k.card(r.b, r.b | card(cards), r.rank, relations) }}{% endfor %}</div>
+    <p><a class="more" href="/brands/#cards">其余十八家的卡片在品牌库</a></p>
     <h3 class="sub" id="ranking">完整机场排名</h3>
     <ol class="ranks">{% for r in top %}{% set p = r.b | firstPlan if r.b else null %}
       <li data-src="R:{{ r.rank }}{% if p %}; L{{ p.line }}{% endif %}"><b>{{ r.rank }}</b><span>{% if r.b %}<a href="/brands/{{ r.b.slug }}/">{{ r.name }}</a><small>¥{{ p.prices.month }}，{{ p.traffic }}</small>{% else %}{{ r.name }}<small>资料待补</small>{% endif %}</span></li>{% endfor %}
@@ -199,3 +197,4 @@ VPN 走的是另一条路：先在设备和服务器之间建立一条加密隧�
 </div>
 <script type="application/json" id="home-data">{{ brands | homeData | json | safe }}</script>
 <script src="/assets/home.js" defer></script>
+<script src="/assets/page.js" defer></script>

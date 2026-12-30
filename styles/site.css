@@ -194,6 +194,70 @@ body:has(#show-src:checked) .prose tr[data-src]::after { content: "［" attr(dat
 .prose .diff p { margin: 0 0 6px; }
 .diff .tag { margin-left: 8px; font-weight: 400; }
 
+/* 品牌卡片：首页、品牌库与专题共用 */
+.cards { display: grid; gap: 28px; }
+.band .cards { margin: 18px 0 14px; }
+.card { background: #fff; border: 1px solid #c9cdd4; border-top: 4px solid var(--ink); padding: 18px 20px 20px; min-width: 0; scroll-margin-top: 16px; }
+.card > * + * { margin-top: 14px; }
+.card header > * + * { margin-top: 2px; }
+.card h3, .prose .card h3 { font-size: 24px; font-weight: 900; margin: 2px 0 0; }
+.card-rank { font-size: 14px; color: var(--muted); }
+.card-pos { font-weight: 700; color: #374151; }
+.card-why { line-height: 1.8; }
+.card h4 { margin: 18px 0 8px; font-size: 16px; }
+.card-price { padding: 14px 0; border-block: 1px solid var(--line); }
+.prose > .card-price { border-top: 0; padding-top: 0; margin-top: 18px; }
+.prose h3 + .states { margin-top: 10px; }
+.fold { border-bottom: 1px solid var(--line); margin-top: 0; }
+.card > .fold { margin-top: 0; }
+.fold > summary, .qa > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 48px; font-weight: 700; }
+.fold > summary::-webkit-details-marker, .qa > summary::-webkit-details-marker { display: none; }
+.fold > summary::after, .qa > summary::after { content: "＋"; font-weight: 400; color: var(--muted); flex: none; }
+.fold[open] > summary::after, .qa[open] > summary::after { content: "－"; }
+.fold > *:last-child { margin-bottom: 18px; }
+.fold .fine { margin-top: 8px; }
+.states { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; border: 1px solid var(--line); background: #fff; }
+.states > div { box-shadow: 0 0 0 1px var(--line); background: #fff; padding: 8px 10px; }
+.states dt { font-size: 15px; font-weight: 700; line-height: 1.5; }
+.states dd { margin: 0; font-size: 14px; line-height: 1.5; color: #374151; }
+.states .na dd { color: var(--muted); }
+.who { display: grid; gap: 4px 36px; }
+.who ul { margin: 0; padding-left: 1.2em; }
+.who li + li { margin-top: .4em; }
+.who h4 { margin-top: 4px; }
+.prose .who h3 { margin: 8px 0 6px; }
+.card-act { display: flex; flex-wrap: wrap; gap: 10px; }
+.card-act .btn { font-size: 15px; padding-inline: 14px; }
+.btn.line[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.cmp-bar { position: fixed; inset: auto 0 0; z-index: 15; background: #fff; border-top: 2px solid var(--ink); padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: center; }
+.cmp-bar[hidden], .cmp-bar [hidden] { display: none; }
+body.has-bar { padding-bottom: 116px; }
+
+/* 首页：精选专题 */
+.topics { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; background: #fff; border: 1px solid #c9cdd4; }
+.topics > li { padding: 18px 16px 14px; min-width: 0; display: flex; flex-direction: column; border-bottom: 1px solid #c9cdd4; }
+.topics > li:nth-child(odd) { border-right: 1px solid #c9cdd4; }
+.topics > li:nth-last-child(-n+2) { border-bottom: 0; }
+.topics svg { width: 34px; height: 34px; fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.topics h3 { font-size: 20px; font-weight: 900; margin-top: 10px; }
+.topics h3 a { text-decoration: none; }
+.topics p { font-size: 15px; line-height: 1.65; color: #374151; margin-top: 6px; }
+.topics .names { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 8px; }
+.topics .names a { padding-block: 5px; }
+.topics .go { margin-top: auto; padding-top: 10px; }
+.topics .go a { font-weight: 700; display: inline-block; padding-block: 5px; color: var(--ink); }
+
+/* 专题问答 */
+.qa { border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.qa:last-of-type { border-bottom: 1px solid var(--line); }
+.prose .qa { margin-top: 0; }
+.qa > summary { padding-block: 12px; }
+.qa > summary h3, .prose .qa > summary h3 { font-size: 18px; margin: 0; line-height: 1.5; }
+.qa > div { padding-bottom: 18px; }
+.qa > div p + p { margin-top: 8px; }
+.qa-tools { margin-top: 10px; min-height: 44px; }
+.rank-table td:first-child { min-width: 0; }
+
 /* 工具页：蓝白 */
 body.tool { background: #f3f6fc; }
 body.tool main { background: rgb(243 246 252 / .92); }
@@ -267,13 +331,15 @@ body.tool .crumbs { color: #4b5563; }
 @media (min-width: 700px) {
   .stories { grid-template-columns: 1fr 1fr; }
   .facts { grid-template-columns: 1fr 1fr; }
-  .foot-in { grid-template-columns: 1.6fr 1.2fr .8fr; }
+  .foot-in { grid-template-columns: 1.6fr 1.3fr .6fr .7fr; }
   .result .facts { grid-template-columns: 1fr 1fr; }
   .needs, .faq, .shots { grid-template-columns: 1fr 1fr; }
   .trio { grid-template-columns: repeat(3, 1fr); margin-top: 26px; }
   .trio li + li { border-top: 1px solid var(--ink); border-left: 0; }
   .trio li + li b::before { content: "→ "; }
   .quick { grid-template-columns: 300px minmax(0, 1fr); }
+  .who { grid-template-columns: 1fr 1fr; }
+  .states { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (min-width: 960px) {
   .lead { grid-template-columns: 1.7fr 1fr; gap: 56px; padding-block: 56px 44px; background: linear-gradient(90deg, var(--sheet) 62%, transparent 76%); }
@@ -289,7 +355,14 @@ body.tool .crumbs { color: #4b5563; }
   .toc-side h2 { font-size: 15px; border-top: 4px solid var(--ink); padding-top: 10px; margin-bottom: 6px; }
   .toc-side li + li { border-top: 1px solid var(--line); }
   .snap { grid-template-columns: 1.1fr 1fr; gap: 36px; }
-  .brand-list .facts { grid-template-columns: repeat(3, 1fr); }
+  .cards .facts { grid-template-columns: repeat(4, 1fr); }
+  .cards.three-up { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cards.three-up .facts, .cards.three-up .who { grid-template-columns: 1fr; }
+  .cards.three-up .states { grid-template-columns: 1fr 1fr; }
+  .cards.three-up .card-why { min-height: 14.4em; }
+  .topics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .topics > li, .topics > li:nth-child(odd) { border-bottom: 0; border-right: 1px solid #c9cdd4; padding: 22px 20px 16px; }
+  .topics > li:last-child { border-right: 0; }
   .panel { grid-template-columns: 340px minmax(0, 1fr); }
   .panel-in { border-bottom: 0; border-right: 1px solid #d4ddf2; }
   .panel-out .scroll { max-height: 720px; overflow-y: auto; padding-right: 14px; }

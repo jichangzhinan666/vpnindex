@@ -6,7 +6,7 @@ kicker: 节点与线路
 crumb: 机场节点
 order: 10
 updated: "2026-12-30"
-related: ["/guides/speed-snapshot/", "/snapshots/", "/clash-airports/"]
+related: ["/vpn-nodes/", "/guides/speed-snapshot/", "/snapshots/"]
 ---
 节点是机场提供的服务器入口，选哪个节点，访问就从哪里出去。比较节点要按顺序看四件事：有没有响应、延迟多高、速率够不够、会不会丢包。线路名称放在最后，因为它说的是类型，不是结果。脱离测试条件的单个数字，不能用来判断好坏。
 

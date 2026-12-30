@@ -4,7 +4,7 @@ description: 机场怎么选？先估每月流量，再排除付不了款的，�
 kicker: 选购指南
 crumb: 机场怎么选
 order: 1
-related: ["/guides/refund-trial/", "/guides/price-per-gb/", "/clash-airports/"]
+related: ["/airports/", "/guides/refund-trial/", "/guides/price-per-gb/"]
 ---
 机场是按流量收费的订阅服务：付一笔钱，得到一段时间内可用的流量和一组节点。挑选时不必从品牌名开始。按“流量、付款、退款、单价”的顺序筛，二十一家很快就能缩到几家。本文的价格和条款都来自资料库，本站没有独立复测。编辑排名不参与这里的筛选。
 

@@ -1,0 +1,18 @@
+---
+layout: article.njk
+---
+{% import "macros.njk" as m %}{% import "card.njk" as k %}
+{{ content | safe }}
+{% if showRanking %}{% set top = ranking.order | ranked(brands) %}
+<h2 id="ranking">二十一家编辑推荐顺序</h2>
+<p data-src="E:ranking">顺序更新于 {{ ranking.date }}，依据是编辑的使用经验，没有测试数据；全部是推广合作。“最低月付”是原价，“用码后”按资料的折扣计算，年付要一次付清，都以结算页为准。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="二十一家编辑推荐顺序，可横向滚动"><table class="cmp rank-table"><thead><tr><th scope="col">顺序</th><th scope="col">品牌</th><th scope="col">定位</th><th scope="col">最低月付</th><th scope="col">用码后</th><th scope="col">最低年付</th><th scope="col">折算每月</th><th scope="col">退款</th></tr></thead><tbody>
+{% for r in top %}{% set c = r.b | card(cards) %}<tr data-src="R:{{ r.rank }}; {{ c.after.src }}; {{ c.year.src }}; {{ c.reason | srcOf }}"><td>{{ r.rank }}</td><th scope="row"><a href="/brands/{{ r.b.slug }}/">{{ r.name }}</a></th><td>{{ c.pos }}</td><td>¥{{ c.month.price }}，{{ c.month.traffic }}</td><td>{{ c.after.short }}</td><td>¥{{ c.year.price }}，每月 {{ c.year.gb }} GB</td><td>约 ¥{{ c.year.per }}</td><td>{{ r.b | refundLabel }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p><a class="more" href="/brands/#cards">查看二十一家的完整卡片</a></p>
+{% endif %}
+<h2 id="faq">{{ crumb }}常见问题</h2>
+<p><button type="button" id="qa-all" class="btn line qa-tools" hidden>全部展开</button></p>
+{% for q in faq %}<details class="qa" id="{{ q.id }}"{% if q.a | srcOf %} data-src="{{ q.a | srcOf }}"{% endif %}{% if loop.first %} open{% endif %}><summary><h3>{{ q.q }}</h3></summary><div>{{ q.a | mdText | safe }}<p class="fine"><a href="#{{ q.id }}">本题链接</a></p></div></details>
+{% endfor %}
+<script src="/assets/page.js" defer></script>

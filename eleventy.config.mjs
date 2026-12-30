@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import MarkdownIt from 'markdown-it';
+import { cardModel } from './scripts/card_model.mjs';
 
 // Markdown 段末的 [[L219; =20/100]] 是事实依据，编译成 data-src，供 scripts/trace_facts.mjs 逐个数字核对。
 function sourcePlugin(md) {
@@ -41,13 +42,17 @@ export default function (cfg) {
   cfg.addFilter('basis', (src) => BASIS.filter(([r]) => r.test(src)).map((x) => x[1]).join('、'));
   cfg.addFilter('fixed', (v, n) => (Math.round((v + 1e-9) * 10 ** n) / 10 ** n).toFixed(n));
   cfg.addFilter('srcOf', (s) => [...String(s).matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1]).join('; '));
+  cfg.addFilter('bare', (s) => String(s).replace(/\s*\[\[[^\]]+\]\]/g, ''));
+  cfg.addFilter('card', (b, cards) => { if (!cards[b.slug]) throw new Error('缺少卡片文案：' + b.name); return cardModel(b, cards[b.slug]); });
+  // 把“适合哪些用户 / 谨慎选择”两张清单放进品牌正文的适合小节，标题只出现一次
+  cfg.addFilter('withWho', (html, lists) => { const out = String(html).replace(/(<h2 id="s\d+">)(?:适合与不适合|适不适合你)(<\/h2>)/, (_, a, z) => `${a}适合哪些用户，谁要谨慎${z}${lists}`); if (out === String(html)) throw new Error('品牌正文缺少“适合与不适合”小节'); return out; });
   // 品牌名接在汉字旁边时，英文或数字的一端补空格：没有 U1S1、前往 Sogo云结算页
   cfg.addFilter('gapEnd', (v) => v.replace(/([\x21-\x7e])$/, '$1 '));
   cfg.addFilter('gap', (v) => v.replace(/^([\x21-\x7e])/, ' $1').replace(/([\x21-\x7e])$/, '$1 '));
   cfg.addFilter('yuan', (v) => String(+(Math.round((v + 1e-9) * 100) / 100).toFixed(2)));
   // 按编辑排名取品牌；没有资料的品牌 b 为空
   cfg.addFilter('ranked', (order, brands) => order.map((r) => ({ ...r, b: brands.find((b) => b.name === r.name) })));
-  cfg.addPassthroughCopy({ styles: 'assets', 'build/snapshots': 'assets/snapshots', 'build/bg': 'assets/bg', 'build/og.png': 'assets/og.png', 'tools/progress.js': 'assets/progress.js', 'tools/home.js': 'assets/home.js' });
+  cfg.addPassthroughCopy({ styles: 'assets', 'build/snapshots': 'assets/snapshots', 'build/bg': 'assets/bg', 'build/og.png': 'assets/og.png', 'tools/progress.js': 'assets/progress.js', 'tools/home.js': 'assets/home.js', 'tools/page.js': 'assets/page.js' });
   cfg.addWatchTarget('./tools/');
   cfg.addShortcode('inlineFile', (f) => readFileSync(f, 'utf8'));
   cfg.addFilter('json', (v) => JSON.stringify(v).replace(/</g, '\\u003c'));
@@ -82,6 +87,8 @@ export default function (cfg) {
     const abs = (u) => site.url + u, out = [];
     if (d.page.url === '/') out.push({ '@type': 'WebSite', name: site.name, url: abs('/'), inLanguage: site.lang });
     if (d.kind === 'article') out.push({ '@type': 'Article', headline: d.title, description: d.description, inLanguage: site.lang, mainEntityOfPage: abs(d.page.url), author: { '@type': 'Organization', name: site.author }, ...(site.publishedDate ? { datePublished: site.publishedDate } : { creativeWorkStatus: 'Draft' }), dateModified: d.updated || site.updated });
+    // 问答结构化数据与页面正文用同一份 front matter 生成，C18 会逐条比对
+    if (d.faq) out.push({ '@type': 'FAQPage', mainEntity: d.faq.map((x) => ({ '@type': 'Question', name: x.q, url: abs(d.page.url) + '#' + x.id, acceptedAnswer: { '@type': 'Answer', text: md.render(x.a).replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim() } })) });
     if (d.page.url !== '/') out.push({ '@type': 'BreadcrumbList', itemListElement: [{ name: '首页', url: '/' }, ...(d.section ? [d.section] : []), { name: d.crumb || d.title, url: d.page.url }].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.url) })) });
     return JSON.stringify({ '@context': 'https://schema.org', '@graph': out }).replace(/</g, '\\u003c');
   });

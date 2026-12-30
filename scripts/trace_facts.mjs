@@ -43,7 +43,7 @@ for (const f of pages) {
   document.querySelectorAll('[data-src]').forEach((e) => { const s = e.getAttribute('data-src'); if (!cache.has(s)) cache.set(s, pool(s)); cache.get(s).errors.forEach((x) => problems.push(`${url} ${x}`)); });
   const w = document.createTreeWalker(document.body, 4);
   for (let n = w.nextNode(); n; n = w.nextNode()) {
-    const text = n.textContent.replace(/U1S1/g, '品牌名'); /* U1S1 是品牌名，不当作数字 */ if (!/\d/.test(text)) continue;
+    const text = n.textContent.replace(/U1S1|v2rayNG?/g, '名称'); /* 名称里的数字不当作数据 */ if (!/\d/.test(text)) continue;
     const holder = n.parentElement.closest('[data-src]'); const p = holder ? cache.get(holder.getAttribute('data-src')) : { items: [] };
     for (const v of nums(text)) {
       const hit = p.items.find((i) => near(i.n, v));

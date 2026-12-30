@@ -7,7 +7,7 @@
 ```
 npm install
 npm run build      # 抽取资料 → 压缩截图 → 生成 dist/
-npm run check      # 并行执行 C1、C3、C5–C10、C12、C13、C15、C16 与资料复核
+npm run check      # 并行执行 C1、C3、C5–C10、C12、C13、C15–C18 与资料复核
 npm run preview    # 默认 http://localhost:4391/
 ```
 
@@ -24,6 +24,8 @@ npm run preview    # 默认 http://localhost:4391/
 | `scripts/` | 抽取、核对、构建与测试 |
 | `reports/` | 验收、差异、字数、事实追踪 |
 | `audit/` | 内容升级前后审计、资料冲突、发布清单、截图 |
+
+品牌卡片的文案（定位、推荐理由、适合与谨慎人群、优惠码适用的套餐和周期）写在 `data/cards.json`，价格仍由 `brands.json` 生成，合成逻辑在 `scripts/card_model.mjs`。四大专题在 `content/topics/`，常见问题写在各篇开头的 `faq` 字段，页面与 FAQPage 结构化数据用同一份。C17 检查卡片，C18 检查专题。
 
 常改的数据：`relations.json` 自营品牌（写进 `owned` 后全站显示“自营品牌”）；`changelog.json` 更新日志；`sources.json` 外部来源，外链必须先登记；`discrepancies.json` 资料矛盾。
 

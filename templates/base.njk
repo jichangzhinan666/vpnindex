@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 {% if kind == "article" %}<script src="/assets/progress.js" defer></script>{% endif %}
-<script type="application/ld+json">{{ { page: page, kind: kind, title: title, description: description, section: section, crumb: crumb, updated: updated } | ld | safe }}</script>
+<script type="application/ld+json">{{ { page: page, kind: kind, title: title, description: description, section: section, crumb: crumb, updated: updated, faq: faq if faqLd else null } | ld | safe }}</script>
 </head>
 <body class="{{ skin or 'news' }}">
 <a class="skip" href="#main">跳到正文</a>
@@ -39,6 +39,7 @@
   <div class="wrap foot-in">
     <section aria-label="推广关系披露"><h2>推广关系披露</h2><p>{{ site.disclosure }}</p></section>
     <section aria-label="使用提醒"><h2>使用提醒</h2><p>{{ site.legal }}</p><p>本站不收集个人数据，不设账号，页面不提交任何信息。付款前检查的勾选状态只保存在你的浏览器里，可以随时清空。</p></section>
+    <nav aria-label="精选专题"><h2>精选专题</h2><ul><li><a href="/vpn-nodes/">VPN节点</a></li><li><a href="/tizi/">梯子推荐</a></li><li><a href="/airports/">机场推荐</a></li><li><a href="/subscription/">机场订阅</a></li></ul></nav>
     <nav aria-label="页脚导航"><h2>站点说明</h2><ul><li><a href="/methods/">方法与披露</a></li><li><a href="/corrections/">更正与待核实</a></li><li><a href="/editors/">编辑说明</a></li><li><a href="/about/">运营者与关系</a></li></ul></nav>
   </div>
 </footer>

@@ -1,0 +1,54 @@
+{% import "macros.njk" as m %}
+{# 品牌卡片：首页、品牌库与专题共用。全部字段写在 HTML 里，展开面板用原生 details，不依赖脚本。 #}
+{% macro cell(label, v, src) %}<div><dt>{{ label }}</dt><dd{% if src %} data-src="{{ src }}"{% endif %}>{{ v }}</dd></div>{% endmacro %}
+{% macro states(list) %}<dl class="states">{% for x in list %}<div{% if not x.ok %} class="na"{% endif %}><dt>{{ x.n }}</dt><dd{% if x.src %} data-src="{{ x.src }}"{% endif %}>{{ x.v }}</dd></div>{% endfor %}</dl>{% endmacro %}
+{% macro people(list) %}<ul>{% for s in list %}<li{% if s | srcOf %} data-src="{{ s | srcOf }}"{% endif %}>{{ s | bare }}</li>{% endfor %}</ul>{% endmacro %}
+
+{% macro offerFacts(b, c) %}<dl class="facts">
+  {{ cell("当前优惠码", b.coupon.code.v, "L" + b.coupon.code.l) }}
+  {{ cell("优惠比例", b.coupon.discount.v, "L" + b.coupon.discount.l) }}
+  {{ cell("适用套餐", b.coupon.scope.v, "L" + b.coupon.scope.l) }}
+  {% if b.coupon.exclude %}{{ cell("不适用", b.coupon.exclude.v, "L" + b.coupon.exclude.l) }}{% endif %}
+  {{ cell("新老用户限制", c.limit.v, "L" + c.limit.l if c.limit.l else "") }}
+  {{ cell("活动有效期", "资料未公布截止日期，以结算页为准") }}
+  {% if c.year %}{{ cell("最低年付能否用码", c.year.after, c.year.afterSrc) }}{% endif %}
+</dl>{% if c.offer.note %}<p class="fine">{{ c.offer.note }}</p>{% endif %}{% if c.longterm %}<p class="fine" data-src="{{ c.longterm | srcOf }}">{{ c.longterm | bare }}</p>{% endif %}{% endmacro %}
+
+{% macro actions(b, full) %}<p class="card-act">
+  {% if full %}<a class="btn dark" href="/brands/{{ b.slug }}/">查看完整品牌档案</a>{% endif %}
+  {% if b.coupon and b.coupon.code %}<button type="button" class="btn line" data-copy="{{ b.coupon.code.v }}">复制优惠码</button>{% endif %}
+  <a class="btn line" href="/tools/#compare={{ b.slug }}" data-compare="{{ b.slug }}" data-name="{{ b.name }}">加入品牌对比</a>
+  {% if full %}<a class="btn line" href="/brands/{{ b.slug }}/#offer">查看品牌优惠</a>{% endif %}
+</p>{% endmacro %}
+
+{% macro card(b, c, rank, relations) %}
+<article class="card" id="card-{{ b.slug }}">
+  <header>
+    <p class="card-rank" data-src="R:{{ rank }}">编辑推荐顺序：第 {{ rank }} 位</p>
+    <h3><a href="/brands/{{ b.slug }}/">{{ b.name }}</a></h3>
+    <p class="card-pos" data-src="{{ c.psrc }}; ={{ c.month.gb }}/1; {{ c.reason | srcOf }}">{{ c.pos }}</p>
+  </header>
+  <p class="card-why" data-src="{{ c.reason | srcOf }}">{{ c.reason | bare }}</p>
+  <dl class="facts card-price">
+    {{ cell("最低月付", "¥" + c.month.price + "，每月 " + c.month.traffic + "（" + c.month.name + "）", c.month.src) }}
+    {% if c.year %}{{ cell("最低年付", "¥" + c.year.price + "，每月 " + c.year.gb + " GB（" + c.year.name + "）", c.year.src) }}
+    {{ cell("年付折算月价", "¥" + c.year.per + "/月（需一次性支付 ¥" + c.year.price + "，非月付套餐）", c.year.src) }}{% else %}{{ cell("最低年付", "暂无年付资料") }}{{ cell("年付折算月价", "暂无年付资料") }}{% endif %}
+    {{ cell("优惠前价格", "¥" + c.month.price + "（" + (c.month.name | gapEnd) + "月付）", c.month.src) }}
+    {{ cell("优惠后价格", c.after.text, c.after.src) }}
+    {{ m.row("流量重置", c.reset) }}{{ m.row("退款", b.refund) }}{{ m.row("试用", b.trial) }}
+  </dl>
+  <details class="fold"><summary>适合哪些用户，谁要谨慎</summary><div class="who"><section><h4>适合哪些用户</h4>{{ people(c.fit) }}</section><section><h4>哪些用户需要谨慎选择</h4>{{ people(c.care) }}</section></div></details>
+  <details class="fold"><summary>优惠与活动</summary>{% if b.coupon and b.coupon.code %}{{ offerFacts(b, c) }}{% else %}<p>暂无已核实活动</p>{% endif %}</details>
+  <details class="fold"><summary>线路、设备与客户端</summary>
+    <h4>基础资料</h4>
+    <dl class="facts">{{ cell("定位", c.pos, c.psrc + "; " + (c.reason | srcOf)) }}{{ cell("推荐顺序", "第 " + rank + " 位，依据编辑使用经验，没有测试数据", "R:" + rank) }}{{ m.row("运营时间", b.founded) }}{{ cell("推广关系", m.relation(b, relations)) }}{{ m.row("核实日期", b.checked) }}{{ m.row("付款方式", b.payments) }}</dl>
+    <h4>线路（资料写法，未实测）</h4>
+    <dl class="facts">{{ m.row("线路类型", b.lineType) }}{{ m.row("节点地区", b.regions) }}{{ m.row("协议", b.protocol) }}</dl>
+    <h4>官方客户端与设备</h4>{{ states(c.systems) }}
+    <h4>第三方客户端</h4>{{ states(c.clients) }}<p class="fine" data-src="L{{ b.thirdParty.l }}">资料原文：{{ b.thirdParty.v }}。“待确认”表示资料没有点名这一款。</p>
+    <h4>流媒体与应用</h4>{{ states(c.apps) }}<p class="fine">“品牌声明”是品牌自己的说法；“未核实”是资料没有提到。本站没有做过测试，所以没有一项标为已测试。</p>
+  </details>
+  {{ actions(b, true) }}
+  <p class="promo">{{ m.promoLink(b, "") }}</p>
+</article>
+{% endmacro %}

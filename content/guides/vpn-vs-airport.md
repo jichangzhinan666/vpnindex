@@ -5,7 +5,7 @@ kicker: 基础概念
 crumb: VPN、梯子与机场
 order: 7
 sourceIds: ["mdn-proxy", "mdn-tunnel"]
-related: ["/proxy/", "/clash-airports/", "/guides/how-to-choose/"]
+related: ["/tizi/", "/proxy/", "/clash-airports/"]
 ---
 VPN 是一类网络技术的名称，梯子是口语里的统称，机场是按流量售卖节点的订阅服务。三个词经常被混着用，但买东西的时候，它们对应的价格、软件和售后都不一样。先说明本站的范围：这里只整理机场的资料，不推荐也不排列 VPN 产品。
 

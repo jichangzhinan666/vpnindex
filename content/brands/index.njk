@@ -5,7 +5,7 @@ crumb: 品牌库
 title: 机场列表：二十一家资料对照
 description: 机场列表收录二十一家的入门档、节点、线路、付款方式、退款与试用写法，全部来自资料库，按本站编辑排名排列，不代表测速结果。价格以结算页为准，资料没有写明的项目直接标注资料未公布。
 ---
-{% import "macros.njk" as m %}
+{% import "macros.njk" as m %}{% import "card.njk" as k %}
 {% set top = ranking.order | ranked(brands) %}
 <p data-src="N:brands">共 {{ stats.brands }} 家，按<a href="/ranking/">编辑排名</a>排列，依据是编辑的使用经验，没有测试数据。表格显示各家的起步档，点品牌名看完整套餐、条款、测速状态和待确认的项目。想按用量和预算排，请用<a href="/tools/#filter-tool">筛选工具</a>；想并排看，请用<a href="/tools/#compare-tool">品牌对比</a>。</p>
 <h2>起步档对照</h2>
@@ -14,13 +14,9 @@ description: 机场列表收录二十一家的入门档、节点、线路、付�
 {% else %}<tr data-src="R:{{ r.rank }}"><td>{{ r.rank }}</td><th scope="row">{{ r.name }}</th><td colspan="9">资料待补：没有收到价格、流量和条款</td></tr>
 {% endif %}{% endfor %}</tbody></table></div>
 <p class="fine">唯兔云的节假日限时档不当作起步档。价格未计优惠码，以结算页为准。</p>
-<h2>逐家资料</h2>
-<ul class="brand-list">
-{% for r in top %}{% if r.b %}{% set b = r.b %}
-<li>
-  <div class="brand-row"><h3><a href="/brands/{{ b.slug }}/">{{ b.name }}</a></h3><p class="fine">{{ m.relation(b, relations) }}</p></div>
-  <dl class="facts">{{ m.row("线路（资料写法）", b.lineType) }}{{ m.row("协议", b.protocol) }}{{ m.row("支持系统", b.systems) }}{{ m.row("付款方式", b.payments) }}{{ m.row("退款（资料写法）", b.refund) }}{{ m.row("不太适合谁（资料写法）", b.notFit) }}</dl>
-  <p class="promo"><a class="more" href="/brands/{{ b.slug }}/">{{ b.name }}资料解读</a>{{ m.promoLink(b, "") }}</p>
-</li>
-{% endif %}{% endfor %}
-</ul>
+<h2 id="cards">逐家卡片：价格、优惠与适用人群</h2>
+<p>每张卡片先给选购要点，线路、设备、客户端与优惠条件放在下面的展开面板里。“年付折算月价”只用来比较，付款时要一次付清全年。</p>
+<div class="cards">
+{% for r in top %}{% if r.b %}{{ k.card(r.b, r.b | card(cards), r.rank, relations) }}{% endif %}{% endfor %}
+</div>
+<script src="/assets/page.js" defer></script>

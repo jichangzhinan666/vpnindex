@@ -24,6 +24,6 @@ kind: article
       <p>发现数字对不上，请看<a href="/corrections/">更正与待核实</a>。</p>
     </section>
     <section class="disclosure" aria-label="推广关系披露"><h2>推广关系披露</h2><p>{{ site.disclosure }}</p></section>
-    <section class="related" aria-label="相关阅读"><h2>接着看</h2><ul>{% for r in collections.all | byUrls(related) %}<li><a href="{{ r.url }}"><b>{{ r.data.title }}</b><span>{{ r.data.description }}</span></a></li>{% endfor %}</ul></section>
+    <section class="related" aria-label="相关阅读"><h2>接着看</h2><ul>{% for r in collections.all | byUrls(related) %}<li{% if r.data.headSrc %} data-src="{{ r.data.headSrc }}"{% endif %}><a href="{{ r.url }}"><b>{{ r.data.title }}</b><span>{{ r.data.description }}</span></a></li>{% endfor %}</ul></section>
   </div>
 </article>

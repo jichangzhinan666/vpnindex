@@ -7,7 +7,7 @@ crumb: Clash 与机场
 order: 9
 updated: "2026-12-30"
 sourceIds: ["cvr", "v2rayng", "hiddify", "shadowrocket"]
-related: ["/nodes/", "/free-nodes/", "/guides/how-to-choose/"]
+related: ["/subscription/", "/nodes/", "/free-nodes/"]
 ---
 Clash 是一类客户端软件的统称，机场是卖节点和流量的服务。所谓“Clash 机场”，意思是这家机场的订阅可以放进 Clash 类软件使用。只装软件没有节点，只买机场没有合适的软件，都连不上。选购时要确认三样：系统、协议、能不能拿到订阅链接。
 
