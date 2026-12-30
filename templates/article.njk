@@ -1,0 +1,29 @@
+---
+layout: base.njk
+kind: article
+---
+{% set items = content | toc %}
+{% macro tocList(items) %}<ol>{% for t in items %}<li><a href="#{{ t.id }}">{{ t.text | safe }}</a></li>{% endfor %}</ol>{% endmacro %}
+<article class="wrap story">
+  <header class="story-head"{% if headSrc %} data-src="{{ headSrc }}"{% endif %}>
+    <p class="kicker">{{ kicker }}</p>
+    <h1>{{ h1 or title }}</h1>
+    <p class="standfirst">{{ description }}</p>
+    <ul class="meta" data-src="META"><li>{{ site.author }}</li>{% if site.publishedDate %}<li>发布 <time datetime="{{ site.publishedDate }}">{{ site.publishedDate }}</time></li>{% endif %}<li>修订 <time datetime="{{ updated or site.updated }}">{{ updated or site.updated }}</time></li><li>资料核对 <time datetime="{{ site.checked }}">{{ site.checked }}</time></li></ul>
+  </header>
+  <details class="toc-fold"><summary>目录</summary><nav aria-label="目录（折叠）">{{ tocList(items) }}</nav></details>
+  <aside class="toc-side"><nav aria-label="目录"><h2>目录</h2>{{ tocList(items) }}</nav></aside>
+  <div class="story-body">
+    <div class="prose">{{ content | safe }}</div>
+    {% if promoBrand or brand %}{% set b = brands | find("name", promoBrand or brand) %}
+    <section class="promo-box" aria-label="{{ b.name }}推广链接"><p><strong>{{ b.name }}</strong>　价格、优惠与退款条件以结算页和平台条款为准。</p><p class="promo"><a class="btn dark" href="{{ b.link | safe }}" rel="sponsored nofollow noopener" target="_blank">前往{{ b.name }}结算页</a><span class="tag">推广链接</span></p></section>{% endif %}
+    <section class="evidence" aria-label="资料依据"><h2>资料依据</h2>
+      <dl class="facts" data-src="META"><div><dt>资料核对日期</dt><dd>{{ site.checked }}（无忧连接为 {{ site.checkedWuyou }}）</dd></div><div><dt>资料更新日期</dt><dd>{{ site.sourceUpdated }}</dd></div><div><dt>截图整理日期</dt><dd>{{ site.snapshotDate }}</dd></div><div><dt>复测情况</dt><dd>本站未独立复测</dd></div></dl>
+      {% if sourceIds %}<p>外部来源：</p><ul>{% for s in sources | byIds(sourceIds) %}<li data-src="E:{{ s.id }}"><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a>（{{ s.checked }} 查阅）</li>{% endfor %}</ul>{% endif %}
+      <label class="src-toggle"><input type="checkbox" id="show-src"> 在正文中显示每段的资料行号</label>
+      <p>发现数字对不上，请看<a href="/corrections/">更正与待核实</a>。</p>
+    </section>
+    <section class="disclosure" aria-label="推广关系披露"><h2>推广关系披露</h2><p>{{ site.disclosure }}</p></section>
+    <section class="related" aria-label="相关阅读"><h2>接着看</h2><ul>{% for r in collections.all | byUrls(related) %}<li><a href="{{ r.url }}"><b>{{ r.data.title }}</b><span>{{ r.data.description }}</span></a></li>{% endfor %}</ul></section>
+  </div>
+</article>

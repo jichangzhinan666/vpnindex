@@ -1,0 +1,97 @@
+---
+layout: base.njk
+skin: tool
+permalink: /tools/
+crumb: 工具
+title: 机场选购工具：筛选、单价与品牌对比
+description: 按每月用量、预算、周期和客户端筛选机场，折算单价，对比两到四家的资料，再逐项完成付款前检查。工具都在浏览器里计算，不发送数据，结果只按价格或名称排列，不是排名，价格以结算页为准。
+---
+{% set data = brands | toolData %}
+{% macro checks(name, items) %}<div class="checks">{% for v in items %}<label><input type="checkbox" name="{{ name }}" value="{{ v }}"><span>{{ v }}</span></label>{% endfor %}</div>{% endmacro %}
+<div class="wrap page">
+  <header class="page-head"><h1>机场选购工具</h1><p class="standfirst">{{ description }}</p></header>
+  <ul class="jump"><li><a href="#filter-tool">按用量筛选</a></li><li><a href="#calc-tool">单价与周期</a></li><li><a href="#compare-tool">品牌对比</a></li><li><a href="#lookup-tool">付款与 AI 速查</a></li><li><a href="#check-tool">付款前检查</a></li><li><a href="/clash-airports/#clients">客户端目录</a></li></ul>
+  <noscript><p>工具需要启用 JavaScript。也可以直接查看<a href="/brands/">品牌库</a>。</p></noscript>
+
+  <section class="panel" id="filter-tool" aria-labelledby="h-filter">
+    <form class="panel-in" id="filter" novalidate>
+      <h2 id="h-filter">按用量筛选</h2><p>每家取该周期付款最少的可满足档，只看周期套餐。</p>
+      <div class="field"><label for="f-need">每月需要的流量（GB）</label><input id="f-need" type="number" inputmode="decimal" min="1" step="any" value="150" aria-describedby="f-error"></div>
+      <div class="field"><label for="f-budget">一次最多付多少（元，可留空）</label><input id="f-budget" type="number" inputmode="decimal" min="0" step="any"></div>
+      <div class="field"><label for="f-cycle">计费周期</label><select id="f-cycle"><option value="month">月付</option><option value="quarter">季付</option><option value="half">半年付</option><option value="year">年付</option></select></div>
+      <p class="error" id="f-error" role="alert"></p>
+      <fieldset class="field"><legend>付款方式（需全部支持）</legend>{{ checks("f-pay", ["支付宝", "微信", "USDT"]) }}</fieldset>
+      <fieldset class="field"><legend>我用的系统（需全部写明支持）</legend>{{ checks("f-sys", ["Windows", "macOS", "iOS", "Android", "Linux", "路由器"]) }}</fieldset>
+      <fieldset class="field"><legend>AI 工具（需全部列出）</legend>{{ checks("f-ai", brands | uniq("ai")) }}</fieldset>
+      <label class="field-check"><input type="checkbox" id="f-refund"><span>只看资料写明可退款的</span></label>
+      <label class="field-check"><input type="checkbox" id="f-unknown"><span>包括资料没有写明的，排在后面</span></label>
+      <div class="field"><label for="f-sort">排序</label><select id="f-sort"><option value="month">按一次付款金额</option><option value="unit">按该档每 GB 单价</option></select></div>
+      <p class="actions"><button class="btn" type="submit">筛选</button><button class="btn ghost" type="reset">重置</button></p>
+    </form>
+    <div class="panel-out">
+      <p class="count" id="f-count" role="status" aria-live="polite"></p>
+      <p class="fine" data-src="META">资料核对日期 {{ site.checked }}（无忧连接为 {{ site.checkedWuyou }}）；价格未计优惠码，以结算页为准。需先联系客服的付款方式不算支持。金额都是人民币，用 USDT 付款时以结算页换算为准。</p>
+      <div class="scroll" id="f-out" tabindex="0" role="region" aria-label="筛选结果"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="calc-tool" aria-labelledby="h-calc">
+    <form class="panel-in" id="calc" novalidate>
+      <h2 id="h-calc">单价与周期计算</h2><p>选品牌看资料标价，或自己输入数字。</p>
+      <div class="field"><label for="c-brand">品牌</label><select id="c-brand"><option value="">自己输入（示例折扣）</option>{% for b in data.brands %}<option value="{{ b.name }}">{{ b.name }}</option>{% endfor %}</select></div>
+      <div class="field" id="c-plan-wrap" hidden><label for="c-plan">套餐</label><select id="c-plan"></select></div>
+      <div class="field"><label for="c-price">价格（元，按月付填写）</label><input id="c-price" type="number" inputmode="decimal" min="0" step="any" value="25" aria-describedby="c-error"></div>
+      <div class="field"><label for="c-gb">流量（GB）</label><input id="c-gb" type="number" inputmode="decimal" min="0" step="any" value="150"></div>
+      <p class="error" id="c-error" role="alert"></p>
+      <p class="actions"><button class="btn" type="submit">计算</button><button class="btn ghost" type="reset">重置</button></p>
+    </form>
+    <div class="panel-out">
+      <p class="count" id="c-mode" role="status" aria-live="polite"></p>
+      <table class="stack-table"><thead><tr><th scope="col">周期</th><th scope="col">一次付款</th><th scope="col">折合月价</th><th scope="col">周期内总流量</th><th scope="col">每 GB 单价</th><th scope="col">口径</th></tr></thead><tbody id="c-out"></tbody></table>
+      <p class="fine" data-src="META">资料核对日期 {{ site.checked }}（无忧连接为 {{ site.checkedWuyou }}）；以结算页为准。未计优惠码。周期内总流量是各月额度相加，每月重置，没用完的不能留到后面。只按人民币计算，其他币种请先换算。</p>
+    </div>
+  </section>
+
+  <section class="panel" id="compare-tool" aria-labelledby="h-versus">
+    <form class="panel-in" id="compare" novalidate>
+      <h2 id="h-versus">品牌对比</h2><p>选两到四家，逐项对照资料字段。</p>
+      {% for i in [1, 2, 3, 4] %}<div class="field"><label for="m-{{ i }}">品牌{{ ["一", "二", "三（可不选）", "四（可不选）"][i - 1] }}</label><select id="m-{{ i }}"><option value="">不选</option>{% for b in data.brands %}<option value="{{ b.slug }}">{{ b.name }}</option>{% endfor %}</select></div>{% endfor %}
+      <p class="actions"><button class="btn" type="button" id="m-copy">复制结果</button><button class="btn ghost" type="button" id="m-link">复制链接</button><button class="btn ghost" type="reset">重置</button></p>
+      <p class="fine" id="m-done" role="status" aria-live="polite"></p>
+    </form>
+    <div class="panel-out">
+      <p class="count" id="m-count" role="status" aria-live="polite"></p>
+      <p class="fine">没有写明的字段显示“资料未公布”，不用别家的数字代替。复制的内容只含品牌资料，不含你的信息。</p>
+      <div class="scroll table-wrap" id="m-out" tabindex="0" role="region" aria-label="品牌对比表，可横向滚动"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="lookup-tool" aria-labelledby="h-lookup">
+    <form class="panel-in" id="lookup" novalidate>
+      <h2 id="h-lookup">付款与 AI 速查</h2><p>按资料原词匹配，HBO 与 HBO Max 分开列。</p>
+      <div class="field"><label for="l-q">品牌名</label><input id="l-q" type="search" autocomplete="off" placeholder="例如 灵动云"></div>
+      <fieldset class="field"><legend>付款方式</legend>{{ checks("l-pay", ["支付宝", "微信", "USDT"]) }}</fieldset>
+      <fieldset class="field"><legend>AI 工具</legend>{{ checks("l-ai", brands | uniq("ai")) }}</fieldset>
+      <fieldset class="field"><legend>流媒体</legend>{{ checks("l-st", brands | uniq("streaming")) }}</fieldset>
+      <p class="actions"><button class="btn" type="submit">查找</button><button class="btn ghost" type="reset">重置</button></p>
+    </form>
+    <div class="panel-out">
+      <p class="count" id="l-count" role="status" aria-live="polite"></p>
+      <p class="fine">流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准。</p>
+      <div class="scroll" id="l-out" tabindex="0" role="region" aria-label="速查结果"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="check-tool" aria-labelledby="h-check">
+    <div class="panel-in">
+      <h2 id="h-check">付款前检查</h2><p>勾选状态只存在你的浏览器里，刷新后还在，不会发送。用完可以清空。</p>
+      <p class="count field" id="k-count" role="status" aria-live="polite"></p>
+      <p class="fine" data-src="META">资料核对日期 {{ site.checked }}（无忧连接为 {{ site.checkedWuyou }}）；以结算页为准。</p>
+    </div>
+    <form class="panel-out" id="check"><fieldset class="field" style="margin-top:0"><legend>逐项确认</legend><div class="checks stack">
+      {% for t in ["套餐名称与每月流量，和我要买的一致。", "结算页金额是这一次要付的总价，周期没有选错。", "知道流量哪一天重置，也知道没用完的能不能留。", "官方客户端支持我的系统；要用第三方客户端的，已经问过能不能拿到订阅链接。", "退款与试用条件已经看过资料原文，并拿到客服书面答复。", "优惠码适用于这个套餐和周期，填写后金额已经变化。", "知道续费时按什么价格，有没有自动续费。", "结算页是从官网或推广链接进入的；如果是推广链接，我知道本站可能得到佣金。", "准备好保存订单号、付款时间和客服联系方式。"] %}<label><input type="checkbox" name="k"><span>{{ t }}</span></label>{% endfor %}
+    </div></fieldset><p class="actions"><button class="btn ghost" type="reset">全部清空</button></p></form>
+  </section>
+</div>
+<script type="application/json" id="tool-data">{{ data | json | safe }}</script>
+<script>{% inlineFile "tools/tool.js" %}</script>

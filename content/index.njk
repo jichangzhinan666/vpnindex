@@ -1,0 +1,201 @@
+---
+layout: base.njk
+title: 2027 机场推荐与选购指南：套餐对比与测速资料
+description: 机场推荐先看条件再看名字。本站整理二十一家机场的真实套餐、付款方式、退款写法和测速截图，可以按每月用量直接筛选，也讲清网络代理、VPN 与机场的关系。每个数字都标明来自资料、截图还是计算。
+---
+{% import "macros.njk" as m %}
+{% set rows = brands | needTable(150) %}{% set top = ranking.order | ranked(brands) %}
+{% set solved = discrepancies | kind("resolved") %}{% set pending = discrepancies | kind("open") %}
+<div class="wrap">
+  <section class="lead">
+    <div>
+      <h1 data-src="Q:2027"><span>2027 机场推荐</span><span>与选购指南</span></h1>
+      <p class="standfirst">先明确每月用量、预算与客户端需求，再对比机场套餐、付款方式、测速依据和售后条款。所有结论以当前资料与实际证据为基础。</p>
+      <p class="promo"><a class="btn dark" href="#compare">查看机场推荐与对比</a><a class="btn line" href="#pick">按自己的用量筛选</a><a href="/proxy/">先了解网络代理</a></p>
+      <div class="lead-note">{% md %}
+挑机场，先看条件，再看名字。先看流量：取手机和电脑最近一个月的用量，加一点余量，找到够用的那一档。再看实际付款：¥20 一个月和“折合每月 ¥20 的年付”不是一回事，后者要一次付清一年。接着确认付款方式和客户端，付不了款、装不上软件，价格再低也没有用。最后问清退款，把答复存下来。做完这四步，二十一家通常只剩几家。 [[Q:20]]
+{% endmd %}</div>
+    </div>
+    <aside class="lead-side" aria-label="资料口径">
+      <h2>这里的数字从哪里来</h2>
+      <ol>
+        <li><a href="/brands/"><b data-src="N:brands">{{ stats.brands }} 家品牌</b><span>价格、流量、付款与退款逐条标注资料行号</span></a></li>
+        <li><a href="/methods/"><b data-src="META">核对于 {{ site.checked }}</b><span data-src="META; Q:2027">无忧连接为 {{ site.checkedWuyou }}。不是 2027 年的测试结果</span></a></li>
+        <li><a href="/snapshots/"><b data-src="N:snapshots">{{ stats.snapshots }} 张测速截图</b><span data-src="META">整理于 {{ site.snapshotDate }}，本站未复测</span></a></li>
+        <li><a href="/corrections/"><b data-src="COUNT:discrepancies">{{ discrepancies.length }} 处资料矛盾</b><span data-src="COUNT:discrepancies.resolved; COUNT:discrepancies.open">{{ solved.length }} 处已有答案，{{ pending.length }} 处待品牌确认</span></a></li>
+      </ol>
+    </aside>
+  </section>
+
+  <section class="band" id="compare" aria-labelledby="h-compare">
+    <h2 id="h-compare">机场推荐与品牌对比</h2>
+    <p data-src="R:20">顺序依据编辑的使用经验，没有测试数据支持；它不代表测速结果，也不是价格高低。上榜品牌都是推广合作。</p>
+    <ul class="picks">{% for r in top.slice(0, 3) %}{% set p = r.b | firstPlan %}
+      <li><p class="kicker" data-src="R:{{ r.rank }}">编辑推荐，第 {{ r.rank }} 位</p>
+        <h3><a href="/brands/{{ r.b.slug }}/">{{ r.b.name }}</a></h3>
+        <dl class="facts" data-src="L{{ p.line }}; ={{ p.prices.month }}/{{ p.gb }}; L{{ r.b.checked.l }}">
+          <div><dt>特点</dt><dd data-src="{{ r.src }}">{{ r.point }}</dd></div>
+          <div><dt>一次最低付款</dt><dd>¥{{ p.prices.month }}，用一个月（{{ p.name }}）</dd></div>
+          <div><dt>流量</dt><dd>每月 {{ p.traffic }}，每 GB 约 ¥{{ (p.prices.month / p.gb) | fixed(3) }}</dd></div>
+          <div><dt>重置</dt><dd data-src="L{{ r.b.rules[0].l }}">{{ r.b.rules[0].v }}</dd></div>
+          <div><dt>官方客户端</dt><dd>{{ r.b | platforms | join("、") }}</dd></div>
+          <div><dt>退款</dt><dd>{{ r.b | refundLabel }}</dd></div>
+          <div><dt>限制</dt><dd data-src="L{{ r.b.notFit.l }}">{{ r.b.notFit.v }}</dd></div>
+          <div><dt>资料</dt><dd>核对于 {{ r.b.checked.v }}，速度未经本站测试</dd></div>
+        </dl>
+        <p class="promo">{{ m.promoLink(r.b, "") }}</p></li>{% endfor %}
+    </ul>
+    <h3 class="sub" id="ranking">完整机场排名</h3>
+    <ol class="ranks">{% for r in top %}{% set p = r.b | firstPlan if r.b else null %}
+      <li data-src="R:{{ r.rank }}{% if p %}; L{{ p.line }}{% endif %}"><b>{{ r.rank }}</b><span>{% if r.b %}<a href="/brands/{{ r.b.slug }}/">{{ r.name }}</a><small>¥{{ p.prices.month }}，{{ p.traffic }}</small>{% else %}{{ r.name }}<small>资料待补</small>{% endif %}</span></li>{% endfor %}
+    </ol>
+    <p class="fine">价格是各家起步档付一个月的金额与流量，未计优惠码。<a href="/ranking/">看排名对照表</a></p>
+    <h3 class="sub" data-src="Q:150; Q:{{ [10, rows.length] | first }}">每月需要 150 GB 时，付款最少的 10 家</h3>
+    <p class="fine">每家取月付价最低的可满足档，按月付价从低到高排列，同价时单价低的在前。推广关系不影响顺序。</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="品牌比较表，可横向滚动"><table class="cmp"><thead><tr><th scope="col">品牌</th><th scope="col">套餐</th><th scope="col">付一个月</th><th scope="col">每月流量</th><th scope="col">每 GB</th><th scope="col">年付，一次付清</th><th scope="col">年付折合每月</th><th scope="col">官方客户端</th><th scope="col">退款</th><th scope="col">资料核对</th></tr></thead><tbody>
+{% for r in rows.slice(0, 10) %}<tr data-src="L{{ r.p.line }}{{ r.p | extraLine }}; ={{ r.p.prices.month }}/{{ r.p.gb }}; L{{ r.b.checked.l }}{% if r.p.prices.year %}; ={{ r.p.prices.year }}/12{% endif %}"><th scope="row"><a href="/brands/{{ r.b.slug }}/">{{ r.b.name }}</a></th><td>{{ r.p.name }}</td><td>¥{{ r.p.prices.month }}</td><td>{{ r.p.traffic }}</td><td>约 ¥{{ (r.p.prices.month / r.p.gb) | fixed(3) }}</td><td>{% if r.p.prices.year %}¥{{ r.p.prices.year }}{% else %}资料未公布{% endif %}</td><td>{% if r.p.prices.year %}约 ¥{{ (r.p.prices.year / 12) | yuan }}{% else %}资料未公布{% endif %}</td><td>{{ r.b | platforms | join("、") }}</td><td>{{ r.b | refundLabel }}</td><td>{{ r.b.checked.v }}</td></tr>
+{% endfor %}</tbody></table></div>
+    <p class="fine" data-src="L2977">周期套餐的流量每月或每 30 天重置，不累积。一次性流量包不在这张表里，因为它没有“每月”的概念。价格未计优惠码，以结算页为准。</p>
+    <p><a class="more" href="/brands/" data-src="N:brands">查看全部 {{ stats.brands }} 家的资料</a></p>
+  </section>
+
+  <section class="band" id="proxy" aria-labelledby="h-proxy">
+    <h2 id="h-proxy">网络代理是什么？机场、VPN 与代理工具的关系</h2>
+    <div class="read">{% md %}
+网络代理是站在你和目标网站之间的中间人。你把请求交给它，它替你发出去，再把结果带回来。它可以转发、缓存或限制请求，网站看到的来源也会变成它。
+
+代理分两个方向。**正向代理**替用户出面，公司的上网代理和机场节点都属于这一类。**反向代理**替网站出面，站在服务器前面分配流量，你通常感觉不到它。
+
+VPN 走的是另一条路：先在设备和服务器之间建立一条加密隧道，再决定哪些流量走进去，常见做法是整台设备都走。机场的客户端则多半按规则分流，只让一部分网站经过节点。具体怎么走，由产品和设置决定，不能只看名字。
+
+“机场”是中文社群的叫法，指出售节点和流量的订阅服务。节点是你连接的那台服务器入口。Clash 一类的软件只负责读取订阅、选择节点和分流，它自己不提供线路。
+
+代理改变的是请求经过谁，不会自动带来匿名、速度或安全。中间那一方能看到你连接了哪里，所以选择代理，也是在选择信任谁。
+{% endmd %}</div>
+    <ol class="trio">
+      <li><b>你的设备</b><span>浏览器和应用发出请求。客户端（例如 Clash 类软件）按规则决定：直接访问，还是交给节点。</span></li>
+      <li><b>中间一方</b><span>机场提供节点与流量；VPN 提供隧道。它知道你在什么时间连接了哪个网站。</span></li>
+      <li><b>目标网站</b><span>看到的是节点的地址，不是你的。网站仍可以通过账号和浏览器认出你。</span></li>
+    </ol>
+    <p class="links"><a href="/proxy/">代理服务器的请求路径</a><a href="/guides/vpn-vs-airport/">VPN 和机场的区别</a><a href="/clash-airports/">Clash 与机场怎么配合</a><a href="/nodes/">节点怎么比较</a></p>
+  </section>
+
+  <section class="band" id="needs" aria-labelledby="h-needs">
+    <h2 id="h-needs">不同需求如何选择机场套餐</h2>
+    <div class="needs">
+      <section><h3>只看网页，偶尔看视频</h3>{% md %}
+先看总付款，再看单价。每月用几十 GB 的人，入门档就够，多出来的流量不会留到下个月。比如唯兔云普通版，付 ¥19.9 得到 150 GB；大佬云福利版付 ¥19.99，得到 120 GB。用量更少，可以看年付小包，但要一次付清一年。 [[L2308; L927]]
+{% endmd %}<p><a href="/tools/#filter-tool">按用量筛选</a></p></section>
+      <section><h3>天天看高清、流量很大</h3>{% md %}
+这时单价才重要。跨界云的无界每月 1800 GB，付 ¥130，每 GB 约 ¥0.072；同样过了 1000 GB，浪网商业档每 GB 是 ¥0.100。再确认重置日：额度按月恢复，月底没用完就作废。 [[L2641; =130/1800; L1280; =200/2000; Q:1000]]
+{% endmd %}<p><a href="/guides/price-per-gb/">每 GB 单价怎么算</a></p></section>
+      <section><h3>几台设备或一家人用</h3>{% md %}
+二十一家的周期套餐都写不限设备，区别在流量包。隐形人的三种流量包分别限 1、2、3 台。全球云、Sogo云、星岛梦、光速云和 U1S1 写明可以在路由类设备上用，飞V 要先问客服。把账号给家人以外的人用，先问客服是否允许。 [[L1481; L2165; L2986; L3157; L3325; L4059; L1141]]
+{% endmd %}<p><a href="/tools/#compare-tool">并排对比设备与系统</a></p></section>
+      <section><h3>在意延迟和稳定</h3>{% md %}
+截图只能提出疑点。梯子云那张图里，香港 20 个节点有 4 个没有响应，平均延迟只算了有响应的部分。六张图都没写测试日期，不能拿来排快慢。可靠的办法是买最短周期，在自己的晚高峰连测几天。 [[S:ladder]]
+{% endmd %}<p><a href="/nodes/">延迟、速率与丢包怎么看</a></p></section>
+      <section><h3>预算紧，怕买错</h3>{% md %}
+先控制可能损失的金额。写明可以退款的只有 3 家，写明不退的有 2 家，15 家要问客服。飞猫云星耀版年付 ¥240，用两个月后不合适又退不了，比按月付多花 ¥190。所以先买一个月，续费前再看一次原价。 [[N:refundYes; N:refundNo; N:refundAsk; L754; =240-25*2]]
+{% endmd %}<p><a href="/guides/refund-trial/">二十一家退款写法</a></p></section>
+    </div>
+  </section>
+
+  <section class="band" id="pick" aria-labelledby="h-pick">
+    <h2 id="h-pick">按你的用量试一次</h2>
+    <p>结果只在你的浏览器里计算，不发送，也不保存。</p>
+    <div class="quick">
+      <form id="home-tool" novalidate>
+        <div class="field"><label for="h-need">每月流量（GB）</label><input id="h-need" type="number" inputmode="decimal" min="1" step="any" value="150"></div>
+        <div class="field"><label for="h-budget">一次最多付多少元（可留空）</label><input id="h-budget" type="number" inputmode="decimal" min="0" step="any"></div>
+        <div class="field"><label for="h-cycle">付款周期</label><select id="h-cycle"><option value="month">月付</option><option value="quarter">季付</option><option value="half">半年付</option><option value="year">年付</option></select></div>
+      </form>
+      <div><p class="count" id="h-count" role="status" aria-live="polite">启用 JavaScript 后可以在这里筛选；上面的比较表不需要脚本。</p><ol id="h-out" class="quick-out"></ol></div>
+    </div>
+    <p class="links"><a href="/tools/#filter-tool">加上付款方式与客户端条件</a><a href="/tools/#calc-tool">算单价与周期</a><a href="/tools/#compare-tool">对比两到四家</a><a href="/tools/#check-tool">付款前检查清单</a><a href="/clash-airports/#clients">客户端目录</a></p>
+  </section>
+
+  <section class="band" id="evidence" aria-labelledby="h-evidence">
+    <h2 id="h-evidence">测速截图能说明什么</h2>
+    <p>截图由资料提供方整理，本站未复测。图上没有测试日期、地点和本地宽带。</p>
+    <div class="shots">
+{% set s1 = snapshots | find("id", "lingdong") %}{% set s2 = snapshots | find("id", "twilight") %}
+      <section><h3><a href="/snapshots/#lingdong">灵动云：带宽</a></h3>{{ m.shot(s1) }}{% md %}
+**能看出：** 工具是 IPCheck.ing，五个地区的下载在 87.63 到 92.88 Mbps 之间，香港最低，新加坡最高。 [[S:lingdong]]
+
+**看不出：** 这是不是节点的上限。五个地区这样接近，也可能是测试者自己的宽带到了顶。每个地区只有一次记录，不能说明晚上如何。
+{% endmd %}</section>
+      <section><h3><a href="/snapshots/#twilight">暮光加速：延迟</a></h3>{{ m.shot(s2) }}{% md %}
+**能看出：** 60 个节点里 50 个有响应，没有响应的 10 个全在台湾。日本平均 43.60 ms，美国 100.50 ms。 [[S:twilight]]
+
+**看不出：** 下载有多快，图上没有带宽。台湾节点是否一直连不上，也要换个时间再测。它和灵动云那张量的不是同一件事，不能比较。
+{% endmd %}</section>
+    </div>
+    <p class="links"><a href="/snapshots/" data-src="N:snapshots">全部 {{ stats.snapshots }} 张截图与读数</a><a href="/guides/speed-snapshot/">怎样读测速截图</a></p>
+  </section>
+
+  <section class="band" id="conflicts" aria-labelledby="h-conflicts">
+    <h2 id="h-conflicts">资料自己打架的地方</h2>
+    <p data-src="COUNT:discrepancies">整理时发现 {{ discrepancies.length }} 处前后不一致。这三处会影响你花多少钱：</p>
+    <div class="three">{% for d in [solved | where("brand", "Sogo云") | first, solved | where("brand", "暮光加速") | first, solved | where("brand", "飞猫云") | first] %}{{ m.diff(d) }}{% endfor %}</div>
+    <p class="links"><a href="/corrections/">全部矛盾与更新记录</a></p>
+  </section>
+
+  <section class="band" id="guides" aria-labelledby="h-guides">
+    <h2 id="h-guides">先读这四篇</h2>
+    <div class="needs">
+      <section><h3><a href="/guides/how-to-choose/">机场怎么选</a></h3>{% md %}
+顺序比名单有用：流量、付款、退款，最后才是单价。同样写“¥20 起”的五家，灵动云给 100 GB，另外四家给 120 GB。需要 150 GB 时，五家都要升到下一档，价格变成 ¥40 或 ¥50。 [[L219-220; L410-411; L2132-2133; L2638-2639; L4035-4036; Q:150]]
+{% endmd %}</section>
+      <section><h3><a href="/guides/refund-trial/">退款与试用怎么看</a></h3>{% md %}
+没有一家写明提供免费试用。“以客服答复为准”的意思是：付款之前，你还不知道能不能退。先问哪个套餐、几天内、用掉多少流量还能退，再付款。
+{% endmd %}</section>
+      <section><h3><a href="/guides/price-per-gb/">每 GB 单价怎么算</a></h3>{% md %}
+大套餐不一定单价低。暮光加速 300 GB 那档每 GB 约 ¥0.133，700 GB 那档反而约 ¥0.143。买大了用不完，实际单价还会更高。 [[L411; =40/300; L412; =100/700]]
+{% endmd %}</section>
+      <section><h3><a href="/free-nodes/">免费节点有什么风险</a></h3>{% md %}
+费用总要有人承担。来源不明的节点，可能是别人被盗的订阅，也可能记录你的连接。这一篇不列节点，只讲怎么判断来源、怎么保护账号。
+{% endmd %}</section>
+    </div>
+    <p class="links"><a href="/guides/">全部指南</a></p>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">常见问题</h2>
+    <div class="faq">
+      <section><h3>这里的机场推荐按什么排序？</h3>{% md %}
+这里有两种顺序。编辑排名依据编辑的使用经验，没有评分，也没有测试数据，上榜品牌都是推广合作，请把这一点计入判断。比较表和筛选工具只按价格排列，编辑排名和推广关系都不会影响它们。两种顺序不一致很正常，你可以按自己的用量重排一次。
+{% endmd %}</section>
+      <section><h3>网络代理和 VPN 有什么区别？</h3>{% md %}
+代理替你转发请求，常见做法是只处理指定的应用或网站。VPN 在设备和服务器之间建一条隧道，通常处理整台设备的流量。两者会重叠，有些客户端也能接管整台设备，所以要看具体产品的说明和设置，不能只凭名称判断。
+{% endmd %}</section>
+      <section><h3>Clash 客户端就是机场吗？</h3>{% md %}
+不是。Clash 类软件只是工具，负责读取订阅、选择节点和按规则分流。节点和流量由机场提供，要另外购买。反过来，买了机场也不一定要用 Clash，二十一家的资料都写明有自己的官方客户端，登录账号就能连接。
+{% endmd %}</section>
+      <section><h3>机场节点是什么？</h3>{% md %}
+节点是机场提供的服务器入口。你选了日本的节点，网站看到的访问就来自日本。同一地区往往有多个节点，方便在某一个连不上时更换。节点多只说明选择多，不说明速度快，也不说明每个节点都能用。
+{% endmd %}</section>
+      <section><h3>年付折算价能当作月付价吗？</h3>{% md %}
+不能。灵动云拂风年付 ¥204，折合约 ¥17 一个月，但你要先付 ¥204。按月付则是每月 ¥20。折算价适合用来比较，不适合用来判断要准备多少钱。中途不想用了，剩下的月份也未必能退。 [[L219; =204/12]]
+{% endmd %}</section>
+      <section><h3>测速截图可以证明什么？</h3>{% md %}
+它证明某一次测试得到了这些读数。延迟图看不出下载速度，单次测试看不出稳定性，没写日期的图也说不清是不是现在的情况。先看有多少节点没有响应，再看平均值，最后找测试时间和宽带。缺了这些，就只当线索。
+{% endmd %}</section>
+      <section><h3>免费节点有什么风险？</h3>{% md %}
+你不知道谁在运营，也不知道它记录什么。节点随时可能失效，来源也可能是别人的付费订阅。真要使用，先找到写明运营者和隐私说明的官方页面，不要在上面登录重要账号，更不要安装来历不明的客户端或证书。
+{% endmd %}</section>
+      <section><h3>怎样检查付款方式和退款？</h3>{% md %}
+先看品牌页的付款一栏，写着“需联系客服”的不能当成现成选项。再开工单，写明套餐和周期，问清几天内可退、已用流量怎么算、退到原账户还是余额。答复截图保存，然后才付款。付完再存订单号和金额。
+{% endmd %}</section>
+      <section><h3>怎样确认客户端兼容？</h3>{% md %}
+看三样：你的系统、机场的协议、客户端支持的协议。三样对得上才算兼容。比如机场只用 VLESS，客户端就必须支持 VLESS。资料都写支持导入第三方客户端，但订阅链接多半要找客服拿，所以下单前先问清楚能不能给。
+{% endmd %}</section>
+      <section><h3>资料怎么核实，推广关系怎么披露？</h3>{% md %}
+价格和条款来自资料库，逐条记录行号，再与手工录入的数据比对。互相矛盾的写进更正页，没有答案的标为待确认。二十一家的购买链接都是推广链接，按钮旁有标注，你购买后本站可能得到佣金。
+{% endmd %}</section>
+    </div>
+    <p class="links"><a href="/methods/">核对方法</a><a href="/about/">运营者与推广关系</a></p>
+  </section>
+</div>
+<script type="application/json" id="home-data">{{ brands | homeData | json | safe }}</script>
+<script src="/assets/home.js" defer></script>

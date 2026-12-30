@@ -1,0 +1,5485 @@
+[
+  {
+    "name": "灵动云",
+    "slug": "lingdong",
+    "en": {
+      "v": "LingDongYun / LingDong Cloud",
+      "l": 132
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年 7 月",
+      "l": 133
+    },
+    "introLine": 102,
+    "link": "https://varnexa.lingdongaff.com/#/?code=LUCcoYub",
+    "linkLine": 134,
+    "tableLine": 9,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 104
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 104
+    },
+    "nodes": {
+      "v": "60",
+      "l": 201
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 201
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10",
+      "l": 202
+    },
+    "lineType": {
+      "v": "IEPL 专线 + BGP 智能调度，穿云套餐为 IPLC 专线",
+      "l": 203
+    },
+    "protocol": {
+      "v": "Shadowsocks",
+      "l": 204
+    },
+    "rate": {
+      "v": "全节点统一 1x 倍率",
+      "l": 205
+    },
+    "plans": [
+      {
+        "name": "拂风",
+        "gb": 100,
+        "traffic": "100 GB",
+        "prices": {
+          "month": 20,
+          "quarter": 57,
+          "half": 108,
+          "year": 204,
+          "y2": 384,
+          "y3": 540
+        },
+        "line": 219,
+        "limited": false
+      },
+      {
+        "name": "驭浪",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 50,
+          "quarter": 142.5,
+          "half": 270,
+          "year": 510,
+          "y2": 960,
+          "y3": 1350
+        },
+        "line": 220,
+        "limited": false
+      },
+      {
+        "name": "破晓",
+        "gb": 700,
+        "traffic": "700 GB",
+        "prices": {
+          "month": 100,
+          "quarter": 285,
+          "half": 540,
+          "year": 1020,
+          "y2": 1920,
+          "y3": 2700
+        },
+        "line": 221,
+        "limited": false
+      },
+      {
+        "name": "凌霄",
+        "gb": 1500,
+        "traffic": "1500 GB",
+        "prices": {
+          "month": 180,
+          "quarter": 513,
+          "half": 972,
+          "year": 1836,
+          "y2": 3456,
+          "y3": 4860
+        },
+        "line": 222,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "穿云（IPLC 专线）",
+        "gb": 70,
+        "traffic": "70 GB",
+        "price": 99,
+        "raw": "70 GB/月，¥99/年（每 30 天刷新）",
+        "line": 228
+      }
+    ],
+    "packs": [
+      {
+        "name": "闲云",
+        "gb": 150,
+        "traffic": "150 GB",
+        "price": 199,
+        "raw": "150 GB，¥199",
+        "line": 231
+      },
+      {
+        "name": "惊云",
+        "gb": 400,
+        "traffic": "400 GB",
+        "price": 499,
+        "raw": "400 GB，¥499",
+        "line": 232
+      },
+      {
+        "name": "飞云",
+        "gb": 800,
+        "traffic": "800 GB",
+        "price": 899,
+        "raw": "800 GB，¥899",
+        "line": 233
+      }
+    ],
+    "custom": [
+      {
+        "name": "至尊私人定制",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（独立带宽、专属公网 IP，约 2–3 个工作日交付）",
+        "line": 236
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.95,
+        "l": 225
+      },
+      "half": {
+        "v": 0.9,
+        "l": 225
+      },
+      "year": {
+        "v": 0.85,
+        "l": 225
+      },
+      "y2": {
+        "v": 0.8,
+        "l": 225
+      },
+      "y3": {
+        "v": 0.75,
+        "l": 225
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 243
+      },
+      {
+        "v": "月内流量用完，可购买同档重置包，价格等于该套餐月付价",
+        "l": 244
+      },
+      {
+        "v": "穿云套餐从购买日起每 30 天刷新 70 GB",
+        "l": 245
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 246
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 261
+    },
+    "systems": {
+      "v": "Windows、macOS、Android（官方客户端），iOS（Nextin 客户端，具体获取方式联系客服）",
+      "l": 262
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 265
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，所有套餐都可联系客服获取对应的订阅链接",
+      "l": 266
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO",
+        "YouTube",
+        "TikTok",
+        "Abema",
+        "Spotify"
+      ],
+      "v": "Netflix、Disney+、HBO、YouTube、TikTok、Abema、Spotify",
+      "l": 274
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney"
+      ],
+      "v": "ChatGPT、Claude、Midjourney",
+      "l": 275
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 277
+    },
+    "coupon": {
+      "code": {
+        "v": "ld888",
+        "l": 284
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 285
+      },
+      "scope": {
+        "v": "拂风、驭浪、破晓、凌霄四档周期套餐（含长周期）",
+        "l": 286
+      },
+      "exclude": {
+        "v": "穿云、不限时流量包、至尊私人定制",
+        "l": 287
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "Crisp 在线客服、工单、Telegram 公告频道",
+      "l": 301
+    },
+    "supportTime": {
+      "v": "工单 24 小时内回复",
+      "l": 302
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "USDT"
+      ],
+      "contact": [
+        "微信"
+      ],
+      "v": "支付宝、USDT；微信支付需联系客服咨询",
+      "l": 305
+    },
+    "refund": {
+      "level": "yes",
+      "v": "可申请退款与升级补差价，具体条件以平台指引为准",
+      "l": 303
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 304
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 306
+      }
+    ],
+    "fit": {
+      "v": "经常用 ChatGPT、Claude 等 AI 工具的人；晚上看 YouTube、Netflix 的人；手机、电脑、平板想共用一个账号的人；第一次买机场、不想折腾配置的新手。",
+      "l": 110
+    },
+    "notFit": {
+      "v": "想先免费试用再决定的人（灵动云没有免费试用）；需要香港、台湾、日本、新加坡、美国以外地区节点的人（目前只有这 5 个地区）。",
+      "l": 111
+    }
+  },
+  {
+    "name": "暮光加速",
+    "slug": "twilight",
+    "en": {
+      "v": "Twilight",
+      "l": 380
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年 6 月",
+      "l": 381
+    },
+    "introLine": 349,
+    "link": "https://varnexa.twilightaff.com/#/?code=J541nwG0",
+    "linkLine": 382,
+    "tableLine": 10,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 351
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 351
+    },
+    "nodes": {
+      "v": "60",
+      "l": 392
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 392
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10",
+      "l": 393
+    },
+    "lineType": {
+      "v": "BGP 智能路由 + IPLC 专线出口",
+      "l": 394
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 395
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 396
+    },
+    "plans": [
+      {
+        "name": "基础版",
+        "gb": 120,
+        "traffic": "120 GB",
+        "prices": {
+          "month": 20,
+          "quarter": 57,
+          "half": 108,
+          "year": 204
+        },
+        "line": 410,
+        "limited": false
+      },
+      {
+        "name": "标准版",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 40,
+          "quarter": 114,
+          "half": 216,
+          "year": 408
+        },
+        "line": 411,
+        "limited": false
+      },
+      {
+        "name": "旗舰版",
+        "gb": 700,
+        "traffic": "700 GB",
+        "prices": {
+          "month": 100,
+          "quarter": 285,
+          "half": 540,
+          "year": 1020
+        },
+        "line": 412,
+        "limited": false
+      },
+      {
+        "name": "至尊版",
+        "gb": 1500,
+        "traffic": "1500 GB",
+        "prices": {
+          "month": 180,
+          "quarter": 513,
+          "half": 972,
+          "year": 1836
+        },
+        "line": 413,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付轻量版",
+        "gb": 70,
+        "traffic": "70 GB",
+        "price": 109,
+        "raw": "70 GB/月，¥109/年（每 30 天刷新）",
+        "line": 416
+      }
+    ],
+    "packs": [
+      {
+        "name": "轻量包",
+        "gb": 150,
+        "traffic": "150 GB",
+        "price": 219,
+        "raw": "150 GB，¥219",
+        "line": 419
+      },
+      {
+        "name": "标准包",
+        "gb": 400,
+        "traffic": "400 GB",
+        "price": 529,
+        "raw": "400 GB，¥529",
+        "line": 420
+      },
+      {
+        "name": "大容量包",
+        "gb": 800,
+        "traffic": "800 GB",
+        "price": 959,
+        "raw": "800 GB，¥959",
+        "line": 421
+      }
+    ],
+    "custom": [
+      {
+        "name": "独享私人定制节点",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（独立带宽、独立公网 IP，需工单咨询）",
+        "line": 424
+      }
+    ],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 429
+      },
+      {
+        "v": "年付轻量版每 30 天刷新 70 GB",
+        "l": 430
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 431
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 440
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android",
+      "l": 441
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 444
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 445
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Hulu",
+        "HBO",
+        "Disney+",
+        "DAZN"
+      ],
+      "v": "Netflix、Hulu、HBO、Disney+、DAZN",
+      "l": 452
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "v": "ChatGPT、Claude",
+      "l": 453
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 454
+    },
+    "coupon": {
+      "code": {
+        "v": "mm88",
+        "l": 461
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 462
+      },
+      "scope": {
+        "v": "周期套餐",
+        "l": 463
+      },
+      "exclude": {
+        "v": "年付轻量版",
+        "l": 464
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "工单",
+      "l": 475
+    },
+    "supportTime": {
+      "v": "24 小时",
+      "l": 476
+    },
+    "payments": {
+      "direct": [
+        "支付宝"
+      ],
+      "contact": [
+        "微信",
+        "USDT"
+      ],
+      "v": "支付宝；微信、USDT 需联系客服",
+      "l": 479
+    },
+    "refund": {
+      "level": "yes",
+      "v": "提供退款，具体条件请先询问客服",
+      "l": 477
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 478
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 480
+      }
+    ],
+    "fit": {
+      "v": "每月流量在 100 GB 以上的中重度用户；一家人或多台设备共用的人；用 ChatGPT、Claude 办公，同时又看海外视频的人。",
+      "l": 357
+    },
+    "notFit": {
+      "v": "习惯随时找在线客服聊天的人（暮光加速的客服渠道是工单）；想用微信或 USDT 付款又不想多问一步的人（这两种付款方式需要先联系客服）。",
+      "l": 358
+    }
+  },
+  {
+    "name": "微风网络",
+    "slug": "breezenet",
+    "en": {
+      "v": "Breezenet",
+      "l": 554
+    },
+    "alias": null,
+    "founded": {
+      "v": "2023 年",
+      "l": 555
+    },
+    "introLine": 523,
+    "link": "https://edp01.breezenetaff.com/#/?code=ERPDWCI0",
+    "linkLine": 556,
+    "tableLine": 11,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 525
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 525
+    },
+    "nodes": {
+      "v": "53",
+      "l": 566
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，53 个节点",
+      "l": 566
+    },
+    "regionNodes": {
+      "v": "香港 14、日本 14（含直连）、新加坡 10、美国 10、台湾 5",
+      "l": 567
+    },
+    "lineType": {
+      "v": "全 IPLC 专线",
+      "l": 568
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 569
+    },
+    "rate": {
+      "v": "1x 倍率",
+      "l": 570
+    },
+    "plans": [
+      {
+        "name": "乘风（Riding）",
+        "gb": 200,
+        "traffic": "200 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 67,
+          "half": 127,
+          "year": 240
+        },
+        "line": 584,
+        "limited": false
+      },
+      {
+        "name": "破风（Breaking）",
+        "gb": 500,
+        "traffic": "500 GB",
+        "prices": {
+          "month": 55,
+          "quarter": 148,
+          "half": 280,
+          "year": 528
+        },
+        "line": 585,
+        "limited": false
+      },
+      {
+        "name": "御风（Mastery）",
+        "gb": 1200,
+        "traffic": "1200 GB",
+        "prices": {
+          "month": 125,
+          "quarter": 337,
+          "half": 637,
+          "year": 998
+        },
+        "line": 586,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "清风（Breeze）",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 99,
+        "raw": "60 GB/月，¥99/年（从购买日起每月自动重置）",
+        "line": 589
+      }
+    ],
+    "packs": [
+      {
+        "name": "微风·不限时",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 100,
+        "raw": "100 GB，¥100",
+        "line": 592
+      },
+      {
+        "name": "信风·不限时",
+        "gb": 270,
+        "traffic": "270 GB",
+        "price": 200,
+        "raw": "270 GB，¥200",
+        "line": 593
+      },
+      {
+        "name": "长风·不限时",
+        "gb": 570,
+        "traffic": "570 GB",
+        "price": 370,
+        "raw": "570 GB，¥370",
+        "line": 594
+      }
+    ],
+    "custom": [],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐从购买日起按月重置，未用完的流量不结转到下月",
+        "l": 599
+      },
+      {
+        "v": "不限时流量永不过期，用完为止",
+        "l": 600
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 601
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数，所有设备共用同一份流量",
+      "l": 610
+    },
+    "systems": {
+      "v": "Windows 10 及以上、macOS 10.15 及以上、Android 5.0 及以上、iOS 15 及以上（iOS 通过 Nextin 登录）",
+      "l": 611
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 614
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 615
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO Max",
+        "TikTok"
+      ],
+      "v": "Netflix、Disney+、HBO Max、TikTok",
+      "l": 623
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Claude、Gemini",
+      "l": 624
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 625
+    },
+    "coupon": {
+      "code": {
+        "v": "weifeng90",
+        "l": 632
+      },
+      "discount": {
+        "v": "9 折",
+        "l": 633
+      },
+      "scope": {
+        "v": "乘风、破风、御风",
+        "l": 634
+      },
+      "exclude": {
+        "v": "清风、微风·不限时、信风·不限时、长风·不限时",
+        "l": 635
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "用户中心工单（在线客服是否开放以官网为准）",
+      "l": 645
+    },
+    "supportTime": {
+      "v": "7×24 小时在线，夜间由 AI 客服值守",
+      "l": 646
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 649
+    },
+    "refund": {
+      "level": "no",
+      "v": "不支持退款",
+      "l": 648
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 647
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 650
+      }
+    ],
+    "fit": {
+      "v": "爱看高清视频、流量消耗大的人；家里多台设备共用一个账号的人；想要 IPLC 专线又不想多花钱的人。",
+      "l": 531
+    },
+    "notFit": {
+      "v": "担心买了不合适、希望能退款的人（微风网络不支持退款，也没有免费试用）；常用台湾节点的人（台湾只有 5 个节点，是五个地区里最少的）。",
+      "l": 532
+    }
+  },
+  {
+    "name": "飞猫云",
+    "slug": "flycat",
+    "en": {
+      "v": "FlyCat Cloud",
+      "l": 724
+    },
+    "alias": null,
+    "founded": {
+      "v": "2023 年",
+      "l": 725
+    },
+    "introLine": 693,
+    "link": "https://flycat1.flycatvipaff.cc/#/?code=Sy0560Tc",
+    "linkLine": 726,
+    "tableLine": 12,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 695
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 695
+    },
+    "nodes": {
+      "v": "63",
+      "l": 736
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国、韩国、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等，共 63 个节点",
+      "l": 736
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 3",
+      "l": 737
+    },
+    "lineType": {
+      "v": "全 IPLC 专线",
+      "l": 738
+    },
+    "protocol": {
+      "v": "Shadowsocks、VLESS",
+      "l": 739
+    },
+    "rate": {
+      "v": "全节点 1x 倍率，高峰不降速",
+      "l": 740
+    },
+    "plans": [
+      {
+        "name": "星耀版",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 67,
+          "half": 127,
+          "year": 240
+        },
+        "line": 754,
+        "limited": false
+      },
+      {
+        "name": "星环版",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 45,
+          "quarter": 121,
+          "half": 229,
+          "year": 432
+        },
+        "line": 755,
+        "limited": false
+      },
+      {
+        "name": "银河版",
+        "gb": 600,
+        "traffic": "600 GB",
+        "prices": {
+          "month": 85,
+          "quarter": 229,
+          "half": 433,
+          "year": 816
+        },
+        "line": 756,
+        "limited": false
+      },
+      {
+        "name": "宇宙版",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "prices": {
+          "month": 150,
+          "quarter": 400,
+          "half": 750,
+          "year": 1360
+        },
+        "line": 757,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "学生版",
+        "gb": 50,
+        "traffic": "50 GB",
+        "price": 84,
+        "raw": "50 GB/月，¥84/年（每月自动刷新）",
+        "line": 763
+      }
+    ],
+    "packs": [
+      {
+        "name": "不限时套餐",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "price": 680,
+        "raw": "1000 GB，¥680（用完可付费重置，¥612）",
+        "line": 766
+      }
+    ],
+    "custom": [
+      {
+        "name": "定制套餐",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 550,
+        "raw": "500 GB/月，¥550/月（独享原生 IP、可选地区、独立带宽，细节以客服报价为准）",
+        "line": 769
+      }
+    ],
+    "discounts": {
+      "year": {
+        "v": 0.8,
+        "l": 760
+      },
+      "y2": {
+        "v": 0.7,
+        "l": 760
+      },
+      "y3": {
+        "v": 0.6,
+        "l": 760
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "季付及以上从购买日起每 30 天刷新流量，未用完的流量不结转",
+        "l": 776
+      },
+      {
+        "v": "高峰不降速，单节点最高 2.5Gbps",
+        "l": 777
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 784
+    },
+    "systems": {
+      "v": "Windows、macOS、Android、iOS",
+      "l": 785
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 788
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 789
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "TikTok"
+      ],
+      "v": "Netflix、Disney+、TikTok",
+      "l": 797
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "v": "ChatGPT、Claude",
+      "l": 798
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 799
+    },
+    "coupon": {
+      "code": {
+        "v": "flycat888",
+        "l": 806
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 807
+      },
+      "scope": {
+        "v": "季付及以上周期套餐",
+        "l": 808
+      },
+      "exclude": {
+        "v": "月付",
+        "l": 809
+      },
+      "limit": {
+        "v": "新用户专享",
+        "l": 810
+      }
+    },
+    "support": {
+      "v": "用户中心工单、在线客服",
+      "l": 821
+    },
+    "supportTime": null,
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 824
+    },
+    "refund": {
+      "level": "ask",
+      "v": "需联系客服，根据订单条款处理",
+      "l": 822
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 823
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，不购买来历不明的账号和订阅链接；价格与优惠以结算页为准",
+        "l": 825
+      }
+    ],
+    "fit": {
+      "v": "学生和预算有限的人；需要韩国、东南亚、欧洲等地区节点的人；第一次接触机场的新手。",
+      "l": 701
+    },
+    "notFit": {
+      "v": "只想按月买又想用优惠码的人（优惠码只能用在季付及以上）；想先免费试用的人（没有免费试用）。",
+      "l": 702
+    }
+  },
+  {
+    "name": "大佬云",
+    "slug": "dalao",
+    "en": {
+      "v": "DalaoYun",
+      "l": 899
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年",
+      "l": 900
+    },
+    "introLine": 868,
+    "link": "https://a01vipaff.dalaoyunaff.com/#/?code=VNBNRLZL",
+    "linkLine": 901,
+    "tableLine": 13,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 870
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 870
+    },
+    "nodes": {
+      "v": "60",
+      "l": 911
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 911
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10",
+      "l": 912
+    },
+    "lineType": {
+      "v": "IEPL 专线",
+      "l": 913
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 914
+    },
+    "rate": {
+      "v": "周期套餐全节点 1x 倍率",
+      "l": 915
+    },
+    "plans": [
+      {
+        "name": "初云·福利版",
+        "gb": 120,
+        "traffic": "120 GB",
+        "prices": {
+          "month": 19.99
+        },
+        "line": 927,
+        "limited": false
+      },
+      {
+        "name": "初云·进阶版",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25
+        },
+        "line": 928,
+        "limited": false
+      },
+      {
+        "name": "凌云·基础版",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 43,
+          "quarter": 123,
+          "year": 408
+        },
+        "line": 929,
+        "limited": false
+      },
+      {
+        "name": "御云·高级版",
+        "gb": 600,
+        "traffic": "600 GB",
+        "prices": {
+          "month": 73,
+          "quarter": 210,
+          "year": 696
+        },
+        "line": 930,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付活动包",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年",
+        "line": 936
+      }
+    ],
+    "packs": [
+      {
+        "name": "闲云·随心包",
+        "gb": 78,
+        "traffic": "78 GB",
+        "price": 99,
+        "raw": "78 GB，¥99",
+        "line": 939
+      },
+      {
+        "name": "悠云·长享包",
+        "gb": 160,
+        "traffic": "160 GB",
+        "price": 199,
+        "raw": "160 GB，¥199",
+        "line": 940
+      }
+    ],
+    "custom": [],
+    "discounts": {},
+    "noHalf": 933,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 945
+      },
+      {
+        "v": "晚高峰不限速，单节点最高 2.5Gbps",
+        "l": 946
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 953
+    },
+    "systems": {
+      "v": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+      "l": 954
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 957
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 958
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "TikTok"
+      ],
+      "v": "Netflix、Disney+、TikTok",
+      "l": 966
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "v": "ChatGPT、Claude",
+      "l": 967
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 968
+    },
+    "coupon": {
+      "code": {
+        "v": "dly888",
+        "l": 975
+      },
+      "discount": {
+        "v": "7 折",
+        "l": 976
+      },
+      "scope": {
+        "v": "所有套餐",
+        "l": 977
+      },
+      "exclude": null,
+      "limit": {
+        "v": "一次性使用",
+        "l": 978
+      }
+    },
+    "support": {
+      "v": "用户中心工单、Crisp 在线客服（在官网或客户端内咨询）",
+      "l": 989
+    },
+    "supportTime": {
+      "v": "真人即时客服，相关资讯需通过永久官网询问",
+      "l": 990
+    },
+    "payments": {
+      "direct": [
+        "支付宝"
+      ],
+      "contact": [],
+      "v": "仅支持支付宝",
+      "l": 993
+    },
+    "refund": {
+      "level": "ask",
+      "v": "需联系客服申请退款",
+      "l": 992
+    },
+    "trial": {
+      "level": "none",
+      "v": "官方不提供试用",
+      "l": 991
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 994
+      }
+    ],
+    "fit": {
+      "v": "预算有限、想先买一个月看看的人；多台设备一起用的人；用量不大、想买年付小包的人。",
+      "l": 876
+    },
+    "notFit": {
+      "v": "只用微信或 USDT 付款的人（大佬云仅支持支付宝）；想买半年付的人（没有半年付这个周期）。",
+      "l": 877
+    }
+  },
+  {
+    "name": "飞V",
+    "slug": "flyv",
+    "en": {
+      "v": "FlyV",
+      "l": 1062
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年",
+      "l": 1063
+    },
+    "introLine": 1037,
+    "link": "https://varnexa.flyvaff.com/#/?code=RQu8TVtE",
+    "linkLine": 1064,
+    "tableLine": 14,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 1039
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 1039
+    },
+    "nodes": {
+      "v": "60",
+      "l": 1075
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60个节点",
+      "l": 1075
+    },
+    "regionNodes": {
+      "v": "香港：IEPL 专线 x20节点；台湾：IEPL 专线 x10节点；日本：IPLC / IEPL 专线 x10节点；新加坡：IPLC / IEPL 专线 x10节点；美国：BGP 直连优化 x10节点",
+      "l": 1078,
+      "l2": 1082
+    },
+    "lineType": {
+      "v": "香港：IEPL 专线 x20节点；台湾：IEPL 专线 x10节点；日本：IPLC / IEPL 专线 x10节点；新加坡：IPLC / IEPL 专线 x10节点；美国：BGP 直连优化 x10节点",
+      "l": 1078,
+      "l2": 1082
+    },
+    "protocol": {
+      "v": "Shadowsocks",
+      "l": 1085
+    },
+    "rate": {
+      "v": "常规会员套餐全节点统一 1x 倍率",
+      "l": 1086
+    },
+    "plans": [
+      {
+        "name": "入门方案",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 71.25,
+          "half": 135,
+          "year": 255
+        },
+        "line": 1100,
+        "limited": false,
+        "priceLine": 1110
+      },
+      {
+        "name": "进阶方案",
+        "gb": 380,
+        "traffic": "380 GB",
+        "prices": {
+          "month": 50,
+          "quarter": 142.5,
+          "half": 270,
+          "year": 510
+        },
+        "line": 1101,
+        "limited": false,
+        "priceLine": 1111
+      },
+      {
+        "name": "高端方案",
+        "gb": 800,
+        "traffic": "800 GB",
+        "prices": {
+          "month": 110,
+          "quarter": 313.5,
+          "half": 594,
+          "year": 1122
+        },
+        "line": 1102,
+        "limited": false,
+        "priceLine": 1112
+      },
+      {
+        "name": "商业方案",
+        "gb": 1800,
+        "traffic": "1.8 TB",
+        "prices": {
+          "month": 190,
+          "quarter": 541.5,
+          "half": 1026,
+          "year": 1938
+        },
+        "line": 1103,
+        "limited": false,
+        "priceLine": 1113
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付标准轻量版",
+        "gb": 65,
+        "traffic": "65 GB",
+        "price": 99,
+        "raw": "65 GB/月，¥99/年",
+        "line": 1116
+      }
+    ],
+    "packs": [
+      {
+        "name": "单次轻量版 · 小流量包",
+        "gb": 130,
+        "traffic": "130 GB",
+        "price": 189,
+        "raw": "130 GB，¥189",
+        "line": 1119
+      },
+      {
+        "name": "单次轻量版 · 标准流量包",
+        "gb": 380,
+        "traffic": "380 GB",
+        "price": 479,
+        "raw": "380 GB，¥479",
+        "line": 1120
+      },
+      {
+        "name": "单次轻量版 · 精英流量包",
+        "gb": 600,
+        "traffic": "600 GB",
+        "price": 799,
+        "raw": "600 GB，¥799",
+        "line": 1121
+      }
+    ],
+    "custom": [
+      {
+        "name": "原生 IP · 独享黄金专线",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（适合 TikTok、跨境电商）",
+        "line": 1124
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.95,
+        "l": 1107,
+        "approx": true
+      },
+      "half": {
+        "v": 0.9,
+        "l": 1108,
+        "approx": true
+      },
+      "year": {
+        "v": 0.85,
+        "l": 1109,
+        "approx": true
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 1129
+      },
+      {
+        "v": "月内流量用完，可购买同档重置包，价格等于该套餐月付价",
+        "l": 1130
+      }
+    ],
+    "devices": {
+      "v": "常规周期套餐不限同时在线设备数，所有设备共享同一套餐流量",
+      "l": 1139
+    },
+    "systems": {
+      "v": "Windows、macOS、Android、iOS",
+      "l": 1140
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 1144
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 1145
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "YouTube Premium",
+        "Prime Video",
+        "Abema",
+        "TVer"
+      ],
+      "v": "Netflix、Disney+、YouTube Premium、Prime Video、Abema、TVer",
+      "l": 1153
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney",
+        "GitHub Copilot"
+      ],
+      "v": "ChatGPT、Claude、Midjourney、GitHub Copilot 等",
+      "l": 1154
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 1155
+    },
+    "coupon": {
+      "code": {
+        "v": "fly20",
+        "l": 1162
+      },
+      "discount": {
+        "v": "8 折（例如入门方案月付折后约 ¥20）",
+        "l": 1163
+      },
+      "scope": {
+        "v": "入门、进阶、高端、商业四档周期套餐（含长周期）",
+        "l": 1164
+      },
+      "exclude": {
+        "v": "年付标准轻量版、不限时流量包、独享黄金专线",
+        "l": 1165
+      },
+      "limit": {
+        "v": "新用户首单专享，每个账号限用一次",
+        "l": 1166
+      }
+    },
+    "support": {
+      "v": "官网用户中心工单",
+      "l": 1177
+    },
+    "supportTime": {
+      "v": "工作时间内处理",
+      "l": 1178
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT（以订单结算页面为准）",
+      "l": 1181
+    },
+    "refund": {
+      "level": "ask",
+      "v": "联系客服确认订单退款条件",
+      "l": 1179
+    },
+    "trial": {
+      "level": "ask",
+      "v": "需联系客服",
+      "l": 1180
+    },
+    "antiFraud": [
+      {
+        "v": "宣称「¥9.9/月」「1 折码」「全场免费」的都不是官方；官方入门价为 ¥25/月，正规优惠码只有 fly20",
+        "l": 1183
+      }
+    ],
+    "fit": {
+      "v": "不想手动配置第三方客户端的新手；流量需求明确、想按档位选的人；需要原生 IP 独享线路做 TikTok 或跨境电商的人。",
+      "l": 1045
+    },
+    "notFit": {
+      "v": "希望客服随时在线的人（飞V 的客服是工单，在工作时间内处理）；主要用美国节点并且指定要专线的人（美国节点是 BGP 直连优化，不是 IEPL / IPLC）。",
+      "l": 1046
+    }
+  },
+  {
+    "name": "浪网",
+    "slug": "wavenet",
+    "en": {
+      "v": "WaveNet",
+      "l": 1251
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年 7 月",
+      "l": 1252
+    },
+    "introLine": 1226,
+    "link": "https://varnexa.wavenetaff.com/#/?code=auP9Tve0",
+    "linkLine": 1253,
+    "tableLine": 15,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 1228
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 1228
+    },
+    "nodes": {
+      "v": "60",
+      "l": 1263
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 1263
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10（后台节点统计）",
+      "l": 1264
+    },
+    "lineType": {
+      "v": "企业级 IEPL 专线 + 三网优化 + 智能负载均衡",
+      "l": 1265
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 1266
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 1267
+    },
+    "plans": [
+      {
+        "name": "入门",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 30,
+          "quarter": 85.5,
+          "half": 162,
+          "year": 306
+        },
+        "line": 1277,
+        "limited": false
+      },
+      {
+        "name": "进阶",
+        "gb": 400,
+        "traffic": "400 GB",
+        "prices": {
+          "month": 70,
+          "quarter": 199.5,
+          "half": 378,
+          "year": 714
+        },
+        "line": 1278,
+        "limited": false
+      },
+      {
+        "name": "高端",
+        "gb": 800,
+        "traffic": "800 GB",
+        "prices": {
+          "month": 120,
+          "quarter": 342,
+          "half": 648,
+          "year": 1224
+        },
+        "line": 1279,
+        "limited": false
+      },
+      {
+        "name": "商业",
+        "gb": 2000,
+        "traffic": "2000 GB",
+        "prices": {
+          "month": 200,
+          "quarter": 570,
+          "half": 1080,
+          "year": 2040
+        },
+        "line": 1280,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付标准（全 IPLC 专线）",
+        "gb": 80,
+        "traffic": "80 GB",
+        "price": 119,
+        "raw": "80 GB/月，¥119/年",
+        "line": 1286
+      }
+    ],
+    "packs": [
+      {
+        "name": "小流量包",
+        "gb": 180,
+        "traffic": "180 GB",
+        "price": 239,
+        "raw": "180 GB，¥239",
+        "line": 1289
+      },
+      {
+        "name": "标准流量包",
+        "gb": 450,
+        "traffic": "450 GB",
+        "price": 569,
+        "raw": "450 GB，¥569",
+        "line": 1290
+      },
+      {
+        "name": "精英流量包",
+        "gb": 900,
+        "traffic": "900 GB",
+        "price": 1099,
+        "raw": "900 GB，¥1099",
+        "line": 1291
+      }
+    ],
+    "custom": [
+      {
+        "name": "定制线路包",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（独享专线、独立公网 IP，约 2–3 个工作日交付）",
+        "line": 1294
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.95,
+        "l": 1283
+      },
+      "half": {
+        "v": 0.9,
+        "l": 1283
+      },
+      "year": {
+        "v": 0.85,
+        "l": 1283
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "流量从购买当日起按月重置，未用完的流量不结转到下月",
+        "l": 1301
+      },
+      {
+        "v": "当月流量用完可以复购，也支持叠加流量包（价格以官网为准）",
+        "l": 1302
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 1303
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 1310
+    },
+    "systems": {
+      "v": "Windows 10 及以上、macOS 10.15 及以上、iOS 12.0 及以上、Android 5.0 及以上",
+      "l": 1311
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 1314
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 1315
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO",
+        "YouTube"
+      ],
+      "v": "Netflix、Disney+、HBO、YouTube",
+      "l": 1323
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Gemini",
+      "l": 1324
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 1326
+    },
+    "coupon": {
+      "code": {
+        "v": "lw888",
+        "l": 1333
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 1334
+      },
+      "scope": {
+        "v": "常规周期套餐",
+        "l": 1335
+      },
+      "exclude": {
+        "v": "年付标准",
+        "l": 1336
+      },
+      "limit": {
+        "v": "新用户首单专享",
+        "l": 1337
+      }
+    },
+    "support": {
+      "v": "Telegram 真人客服、工单",
+      "l": 1347
+    },
+    "supportTime": {
+      "v": "在后台咨询客服；客服未第一时间回复时，可提交工单",
+      "l": 1348
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 1351
+    },
+    "refund": {
+      "level": "ask",
+      "v": "需联系客服",
+      "l": 1349
+    },
+    "trial": {
+      "level": "ask",
+      "v": "需联系客服",
+      "l": 1350
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 1352
+      }
+    ],
+    "fit": {
+      "v": "重度流量用户和小团队；多台设备共用的人；需要独享专线和独立公网 IP 的人。",
+      "l": 1234
+    },
+    "notFit": {
+      "v": "只想花 ¥20 左右入门的人（浪网入门月付 ¥30，新用户首单填码后 ¥24）；希望退款和试用规则写得明明白白的人（这两项都要先联系客服确认）。",
+      "l": 1235
+    }
+  },
+  {
+    "name": "隐形人",
+    "slug": "invisible",
+    "en": {
+      "v": "Invisible Network",
+      "l": 1420
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年",
+      "l": 1421
+    },
+    "introLine": 1395,
+    "link": "https://varnexa.invisibleaff.com/#/?code=EK3xs9ZO",
+    "linkLine": 1422,
+    "tableLine": 16,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 1397
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 1397
+    },
+    "nodes": {
+      "v": "60",
+      "l": 1432
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 1432
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10",
+      "l": 1433
+    },
+    "lineType": {
+      "v": "全节点 IEPL 专线 + BGP 智能优化",
+      "l": 1434
+    },
+    "protocol": {
+      "v": "VLESS（配合 TLS / REALITY）",
+      "l": 1435
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 1436
+    },
+    "plans": [
+      {
+        "name": "白银纪元",
+        "gb": 144,
+        "traffic": "144 GB",
+        "prices": {
+          "month": 24,
+          "quarter": 68.4,
+          "half": 129.6,
+          "year": 244.8
+        },
+        "line": 1449,
+        "limited": false
+      },
+      {
+        "name": "黄金序列",
+        "gb": 360,
+        "traffic": "360 GB",
+        "prices": {
+          "month": 48,
+          "quarter": 136.8,
+          "half": 259.2,
+          "year": 489.6
+        },
+        "line": 1450,
+        "limited": false
+      },
+      {
+        "name": "铂金至臻",
+        "gb": 750,
+        "traffic": "750 GB",
+        "prices": {
+          "month": 105,
+          "quarter": 299.25,
+          "half": 567,
+          "year": 1071
+        },
+        "line": 1451,
+        "limited": false
+      },
+      {
+        "name": "钻石穹顶",
+        "gb": 1600,
+        "traffic": "1600 GB",
+        "prices": {
+          "month": 185,
+          "quarter": 527.25,
+          "half": 999,
+          "year": 1887
+        },
+        "line": 1452,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "星耀风暴",
+        "gb": 80,
+        "traffic": "80 GB",
+        "price": 109,
+        "raw": "80 GB/月，¥109/年（每 30 天刷新）",
+        "line": 1458
+      }
+    ],
+    "packs": [
+      {
+        "name": "小流量包",
+        "gb": 160,
+        "traffic": "160 GB",
+        "price": 229,
+        "raw": "160 GB，¥229（限 1 台设备）",
+        "line": 1461
+      },
+      {
+        "name": "标准流量包",
+        "gb": 420,
+        "traffic": "420 GB",
+        "price": 549,
+        "raw": "420 GB，¥549（限 2 台设备）",
+        "line": 1462
+      },
+      {
+        "name": "精英流量包",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "price": 1199,
+        "raw": "1000 GB，¥1199（限 3 台设备）",
+        "line": 1463
+      }
+    ],
+    "custom": [
+      {
+        "name": "王者定制版（独享带宽）",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月",
+        "line": 1466
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.95,
+        "l": 1455
+      },
+      "half": {
+        "v": 0.9,
+        "l": 1455
+      },
+      "year": {
+        "v": 0.85,
+        "l": 1455
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 1471
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 1472
+      }
+    ],
+    "devices": {
+      "v": "周期套餐不限设备；一次性流量包限 1 / 2 / 3 台",
+      "l": 1481
+    },
+    "systems": {
+      "v": "Windows、macOS、Linux、iOS、Android",
+      "l": 1482
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 1485
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 1486
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "Prime Video",
+        "BBC",
+        "Abema",
+        "TVer"
+      ],
+      "v": "Netflix、Disney+、Prime Video、BBC、Abema、TVer",
+      "l": 1494
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "GitHub Copilot",
+        "Hugging Face"
+      ],
+      "v": "ChatGPT、GitHub Copilot、Hugging Face",
+      "l": 1495
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 1496
+    },
+    "coupon": {
+      "code": {
+        "v": "yxr888",
+        "l": 1503
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 1504
+      },
+      "scope": {
+        "v": "全部套餐（个别套餐无法使用时，需联系客服核对）",
+        "l": 1505
+      },
+      "exclude": null,
+      "limit": {
+        "v": "新用户限用一次",
+        "l": 1506
+      }
+    },
+    "support": {
+      "v": "24 小时客服专线",
+      "l": 1516
+    },
+    "supportTime": {
+      "v": "24 小时在线客服",
+      "l": 1517
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 1520
+    },
+    "refund": {
+      "level": "yes",
+      "v": "支持不满意退款，适用范围以条款为准",
+      "l": 1518
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 1519
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 1521
+      }
+    ],
+    "fit": {
+      "v": "流量用得多的人；想要售后有保障的人；需要独享带宽的人；Linux 用户。",
+      "l": 1403
+    },
+    "notFit": {
+      "v": "想买一次性流量包给多台设备用的人（三个流量包分别限 1、2、3 台设备）；想先免费试用的人（没有免费试用）。",
+      "l": 1404
+    }
+  },
+  {
+    "name": "梯子云",
+    "slug": "ladder",
+    "en": {
+      "v": "LadderCloud",
+      "l": 1594
+    },
+    "alias": null,
+    "founded": {
+      "v": "2025 年",
+      "l": 1595
+    },
+    "introLine": 1564,
+    "link": "https://tiziy01.ladderaff.com/#/?code=LGBPYVFE",
+    "linkLine": 1596,
+    "tableLine": 17,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 1566
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 1566
+    },
+    "nodes": {
+      "v": "60",
+      "l": 1606
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 1606
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10",
+      "l": 1607
+    },
+    "lineType": {
+      "v": "初阶：基础中转；中阶：BGP 三网入口优化 + 中转出口；高阶：IEPL 专线；顶阶：企业级专线集群",
+      "l": 1610,
+      "l2": 1613
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 1614
+    },
+    "rate": {
+      "v": "初阶套餐全节点 1x 计费（其他档位未列倍率表）",
+      "l": 1615
+    },
+    "plans": [
+      {
+        "name": "初阶网络·基础视界",
+        "gb": 125,
+        "traffic": "125 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 71.25,
+          "half": 135,
+          "year": 255,
+          "y2": 480,
+          "y3": 675
+        },
+        "line": 1628,
+        "limited": false
+      },
+      {
+        "name": "中阶加速·极清多线",
+        "gb": 350,
+        "traffic": "350 GB",
+        "prices": {
+          "month": 60,
+          "quarter": 171,
+          "half": 324,
+          "year": 612,
+          "y2": 1152,
+          "y3": 1620
+        },
+        "line": 1629,
+        "limited": false
+      },
+      {
+        "name": "高阶专线·全球智联",
+        "gb": 750,
+        "traffic": "750 GB",
+        "prices": {
+          "month": 110,
+          "quarter": 313.5,
+          "half": 594,
+          "year": 1122,
+          "y2": 2112,
+          "y3": 2970
+        },
+        "line": 1630,
+        "limited": false
+      },
+      {
+        "name": "顶阶商业·全球骨干",
+        "gb": 1600,
+        "traffic": "1600 GB",
+        "prices": {
+          "month": 190,
+          "quarter": 541.5,
+          "half": 1026,
+          "year": 1938,
+          "y2": 3648,
+          "y3": 5130
+        },
+        "line": 1631,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "天梯随行·年度保活方案",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 89,
+        "raw": "60 GB/月，¥89/年",
+        "line": 1637
+      }
+    ],
+    "packs": [
+      {
+        "name": "永不限时轻量包",
+        "gb": 120,
+        "traffic": "120 GB",
+        "price": 169,
+        "raw": "120 GB，¥169",
+        "line": 1640
+      },
+      {
+        "name": "永不限时标准包",
+        "gb": 350,
+        "traffic": "350 GB",
+        "price": 449,
+        "raw": "350 GB，¥449",
+        "line": 1641
+      },
+      {
+        "name": "永不限时精英包",
+        "gb": 700,
+        "traffic": "700 GB",
+        "price": 849,
+        "raw": "700 GB，¥849",
+        "line": 1642
+      }
+    ],
+    "custom": [
+      {
+        "name": "云端独享·私人定制专线",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（独享公网 IP、独立带宽，约 2–3 个工作日交付）",
+        "line": 1645
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.95,
+        "l": 1634
+      },
+      "half": {
+        "v": 0.9,
+        "l": 1634
+      },
+      "year": {
+        "v": 0.85,
+        "l": 1634
+      },
+      "y2": {
+        "v": 0.8,
+        "l": 1634
+      },
+      "y3": {
+        "v": 0.75,
+        "l": 1634
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "所有周期套餐每月重置，未用完的流量不结转到下月",
+        "l": 1650
+      },
+      {
+        "v": "品牌资料写全程不限速",
+        "l": 1651
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 1658
+    },
+    "systems": {
+      "v": "Windows、macOS、Android、iOS（官方自研客户端）",
+      "l": 1659
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 1662
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接，可用于 Clash、Clash Verge、Shadowrocket、sing-box 等",
+      "l": 1663
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "YouTube",
+        "Disney+",
+        "TikTok",
+        "Spotify"
+      ],
+      "v": "Netflix、YouTube、Disney+、TikTok、Spotify",
+      "l": 1671
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Claude、Gemini",
+      "l": 1672
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 1673
+    },
+    "coupon": {
+      "code": {
+        "v": "tzy888",
+        "l": 1680
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 1681
+      },
+      "scope": {
+        "v": "初阶网络·基础视界（125 GB/月）",
+        "l": 1682
+      },
+      "exclude": null,
+      "limit": null
+    },
+    "support": {
+      "v": "在线客服、工单",
+      "l": 1692
+    },
+    "supportTime": {
+      "v": "24 小时在线客服",
+      "l": 1693
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 1696
+    },
+    "refund": {
+      "level": "ask",
+      "v": "未见正式退款政策，以面板条款或客服书面答复为准",
+      "l": 1694
+    },
+    "trial": {
+      "level": "unknown",
+      "v": "未见免费试用说明",
+      "l": 1695
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 1697
+      }
+    ],
+    "fit": {
+      "v": "新手和轻度上网的人；需要备用连接的人；想用 Clash Verge、sing-box 等多种客户端的人；需要独享 IP 的跨境业务用户。",
+      "l": 1572
+    },
+    "notFit": {
+      "v": "花入门价就想用专线的人（初阶档不是专线）；非常在意退款保障的人（梯子云未见正式的退款政策）。",
+      "l": 1573
+    }
+  },
+  {
+    "name": "无忧连接",
+    "slug": "wuyou",
+    "en": {
+      "v": "WuyouLink",
+      "l": 1765
+    },
+    "alias": {
+      "v": "无忧",
+      "l": 1766
+    },
+    "founded": {
+      "v": "2026 年",
+      "l": 1767
+    },
+    "introLine": 1740,
+    "link": "https://wep01.worryfreeaff.com/#/?code=FCliUHlf",
+    "linkLine": 1768,
+    "tableLine": 18,
+    "checked": {
+      "v": "2026-12-13",
+      "l": 1742
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 1742
+    },
+    "nodes": {
+      "v": "50",
+      "l": 1778
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "l": 1778
+    },
+    "regionNodes": {
+      "v": "香港 15、台湾 5、日本 10、新加坡 10、美国 10",
+      "l": 1779
+    },
+    "lineType": {
+      "v": "IPLC 专线（舒心为高级 IPLC，省心、MINI 为黄金 IPLC，随心、忘忧与永久不限时包为钻石 IPLC）；顶级专线·钻石无忧链接为 IEPL 专线，单节点峰值 2.5 Gbps",
+      "l": 1780
+    },
+    "protocol": {
+      "v": "VLESS、Trojan、Hysteria2",
+      "l": 1781
+    },
+    "rate": {
+      "v": "全线 1x 倍率",
+      "l": 1782
+    },
+    "plans": [
+      {
+        "name": "舒心链接",
+        "gb": 160,
+        "traffic": "160 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 67,
+          "half": 127,
+          "year": 240
+        },
+        "line": 1795,
+        "limited": false
+      },
+      {
+        "name": "省心链接",
+        "gb": 350,
+        "traffic": "350 GB",
+        "prices": {
+          "month": 45,
+          "quarter": 121,
+          "half": 229,
+          "year": 432
+        },
+        "line": 1796,
+        "limited": false
+      },
+      {
+        "name": "随心链接",
+        "gb": 600,
+        "traffic": "600 GB",
+        "prices": {
+          "month": 77,
+          "quarter": 207,
+          "half": 392,
+          "year": 739
+        },
+        "line": 1797,
+        "limited": false
+      },
+      {
+        "name": "忘忧链接",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "prices": {
+          "month": 117,
+          "quarter": 315,
+          "half": 596,
+          "year": 1123
+        },
+        "line": 1798,
+        "limited": false
+      },
+      {
+        "name": "顶级专线·钻石无忧链接（IEPL 专线，原生 IP）",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 79,
+          "quarter": 230,
+          "half": 450,
+          "year": 800
+        },
+        "line": 1799,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "MINI·年付链接（黄金 IPLC 专线）",
+        "gb": 50,
+        "traffic": "50 GB",
+        "price": 79,
+        "raw": "50 GB/月，¥79/年（每月自动刷新流量）",
+        "line": 1802
+      }
+    ],
+    "packs": [
+      {
+        "name": "100G 永久不限时·无忧链接",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 98,
+        "raw": "100 GB，¥98",
+        "line": 1805
+      },
+      {
+        "name": "300G 永久不限时·无忧链接",
+        "gb": 300,
+        "traffic": "300 GB",
+        "price": 268,
+        "raw": "300 GB，¥268",
+        "line": 1806
+      },
+      {
+        "name": "1TB 永久不限时·无忧链接",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "price": 680,
+        "raw": "1000 GB，¥680",
+        "line": 1807
+      }
+    ],
+    "custom": [
+      {
+        "name": "无忧专业级定制套餐",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（专属定制节点、独享原生 IP、独立带宽，线路与地区需联系客服确认；适合跨境电商、TikTok 直播、社媒推广、远程办公）",
+        "line": 1810
+      }
+    ],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 1815
+      },
+      {
+        "v": "顶级专线·钻石无忧链接每 30 天刷新流量",
+        "l": 1816
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 1817
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 1824
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android",
+      "l": 1825
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 1828
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 1829
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Hulu",
+        "HBO",
+        "Disney+",
+        "HUGO",
+        "YouTube",
+        "TikTok"
+      ],
+      "v": "Netflix、Hulu、HBO、Disney+、HUGO、YouTube、TikTok",
+      "l": 1836
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Gemini",
+      "l": 1837
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 1840
+    },
+    "coupon": {
+      "code": {
+        "v": "wuyou666",
+        "l": 1847
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 1848
+      },
+      "scope": {
+        "v": "舒心链接（160 GB/月，月付 ¥25）",
+        "l": 1849
+      },
+      "exclude": {
+        "v": "MINI·年付链接",
+        "l": 1850
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "在线客服",
+      "l": 1861
+    },
+    "supportTime": {
+      "v": "7×24 小时在线，夜间由 AI 客服值守",
+      "l": 1862
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 1865
+    },
+    "refund": {
+      "level": "ask",
+      "v": "依实际订单条件处理，以客服答复为准",
+      "l": 1863
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用，可购买常规月付套餐体验",
+      "l": 1864
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 1866
+      }
+    ],
+    "fit": {
+      "v": "跨境电商和 TikTok 用户；预算有限想先试一个月的人；想备一条低价备用线路的人。",
+      "l": 1748
+    },
+    "notFit": {
+      "v": "常用台湾节点的人（台湾只有 5 个节点）；想先免费试用的人（没有免费试用，只能买月付体验）。",
+      "l": 1749
+    }
+  },
+  {
+    "name": "Firefly",
+    "slug": "firefly",
+    "en": {
+      "v": "Firefly",
+      "l": 1934
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年",
+      "l": 1935
+    },
+    "introLine": 1909,
+    "link": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg",
+    "linkLine": 1936,
+    "tableLine": 19,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 1911
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 1911
+    },
+    "nodes": {
+      "v": "49",
+      "l": 1946
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，49 个节点",
+      "l": 1946
+    },
+    "regionNodes": {
+      "v": "香港 15、台湾 5、日本 10、新加坡 10、美国 9（共 49 个）",
+      "l": 1947
+    },
+    "lineType": {
+      "v": "IPLC 专线",
+      "l": 1948
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 1949
+    },
+    "rate": {
+      "v": "1.0x",
+      "l": 1950
+    },
+    "plans": [
+      {
+        "name": "Lite",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 67,
+          "year": 240
+        },
+        "line": 1965,
+        "limited": false
+      },
+      {
+        "name": "Plus",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 45,
+          "quarter": 121,
+          "year": 432
+        },
+        "line": 1966,
+        "limited": false
+      },
+      {
+        "name": "Blaze",
+        "gb": 600,
+        "traffic": "600 GB",
+        "prices": {
+          "month": 85,
+          "quarter": 229,
+          "year": 816
+        },
+        "line": 1967,
+        "limited": false
+      },
+      {
+        "name": "Nova",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "prices": {
+          "month": 150,
+          "quarter": 400,
+          "year": 1360
+        },
+        "line": 1968,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付版",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年",
+        "line": 1974
+      }
+    ],
+    "packs": [
+      {
+        "name": "不限时套餐",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 100,
+        "raw": "100 GB，¥100",
+        "line": 1977
+      }
+    ],
+    "custom": [],
+    "discounts": {},
+    "noHalf": 1971,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 1982
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 1983
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 1990
+    },
+    "systems": {
+      "v": "Windows 10 及以上、macOS 10.15 及以上、Android 5.0 及以上、iOS 12.0 及以上",
+      "l": 1991
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 1994
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 1995
+    },
+    "streaming": {
+      "list": [
+        "YouTube",
+        "Netflix",
+        "Disney+",
+        "HBO"
+      ],
+      "v": "YouTube、Netflix、Disney+、HBO",
+      "l": 2003
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini",
+        "Meta AI"
+      ],
+      "v": "ChatGPT、Gemini、Meta AI",
+      "l": 2004
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 2005
+    },
+    "coupon": {
+      "code": {
+        "v": "firefly",
+        "l": 2012
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 2013
+      },
+      "scope": {
+        "v": "Lite、Plus、Blaze、Nova",
+        "l": 2014
+      },
+      "exclude": {
+        "v": "年付版",
+        "l": 2015
+      },
+      "limit": {
+        "v": "新用户专享",
+        "l": 2016
+      }
+    },
+    "support": {
+      "v": "在线客服",
+      "l": 2027
+    },
+    "supportTime": {
+      "v": "7×24 小时在线，夜间由 AI 客服值守",
+      "l": 2028
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、USDT",
+      "l": 2031
+    },
+    "refund": {
+      "level": "ask",
+      "v": "通过工单申请，以客服答复为准",
+      "l": 2029
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用，可购买最低月付套餐体验",
+      "l": 2030
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 2032
+      }
+    ],
+    "fit": {
+      "v": "常用 AI 工具办公的人；晚上追剧的人；多设备用户；用量不大、想买年付的人。",
+      "l": 1917
+    },
+    "notFit": {
+      "v": "只用微信支付的人（Firefly 的付款方式是支付宝和 USDT）；想买半年付的人（没有半年付）。",
+      "l": 1918
+    }
+  },
+  {
+    "name": "全球云",
+    "slug": "quanqiu",
+    "en": {
+      "v": "QuanQiu Cloud",
+      "l": 2100
+    },
+    "alias": {
+      "v": "GlobalCloud",
+      "l": 2101
+    },
+    "founded": {
+      "v": "2026 年",
+      "l": 2102
+    },
+    "introLine": 2075,
+    "link": "https://n3oplhjnm.quanqiugttt1.club/#/?code=dNDKX0yU",
+    "linkLine": 2103,
+    "tableLine": 20,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 2077
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 2077
+    },
+    "nodes": {
+      "v": "60",
+      "l": 2113
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，60 个节点",
+      "l": 2113
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10（其他地区需联系客服增加）",
+      "l": 2114
+    },
+    "lineType": {
+      "v": "BGP 智能优化 + 专线出口；轻量版为 IPLC 专线",
+      "l": 2115
+    },
+    "protocol": {
+      "v": "VLESS、Shadowsocks",
+      "l": 2116
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 2117
+    },
+    "plans": [
+      {
+        "name": "入门方案",
+        "gb": 120,
+        "traffic": "120 GB",
+        "prices": {
+          "month": 20,
+          "quarter": 54,
+          "half": 102,
+          "year": 192
+        },
+        "line": 2132,
+        "limited": false
+      },
+      {
+        "name": "进阶方案",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 40,
+          "quarter": 108,
+          "half": 204,
+          "year": 384
+        },
+        "line": 2133,
+        "limited": false
+      },
+      {
+        "name": "高端方案",
+        "gb": 700,
+        "traffic": "700 GB",
+        "prices": {
+          "month": 100,
+          "quarter": 270,
+          "half": 510,
+          "year": 960
+        },
+        "line": 2134,
+        "limited": false
+      },
+      {
+        "name": "商业方案",
+        "gb": 1500,
+        "traffic": "1500 GB",
+        "prices": {
+          "month": 180,
+          "quarter": 486,
+          "half": 918,
+          "year": 1728
+        },
+        "line": 2135,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "轻量版（全 IPLC 专线）",
+        "gb": 59,
+        "traffic": "59 GB",
+        "price": 99,
+        "raw": "59 GB/月，¥99/年",
+        "line": 2141
+      }
+    ],
+    "packs": [
+      {
+        "name": "不限时轻量包",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 100,
+        "raw": "100 GB，¥100",
+        "line": 2144
+      },
+      {
+        "name": "不限时标准包",
+        "gb": 400,
+        "traffic": "400 GB",
+        "price": 360,
+        "raw": "400 GB，¥360",
+        "line": 2145
+      },
+      {
+        "name": "不限时大容量包",
+        "gb": 800,
+        "traffic": "800 GB",
+        "price": 700,
+        "raw": "800 GB，¥700",
+        "line": 2146
+      }
+    ],
+    "custom": [
+      {
+        "name": "独享私人专线节点",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（独立带宽、独立公网 IP，约 2–3 个工作日交付）",
+        "line": 2149
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.9,
+        "l": 2138
+      },
+      "half": {
+        "v": 0.85,
+        "l": 2138
+      },
+      "year": {
+        "v": 0.8,
+        "l": 2138
+      },
+      "y2": {
+        "v": 0.7,
+        "l": 2138
+      },
+      "y3": {
+        "v": 0.6,
+        "l": 2138
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐按月重置流量（自然月 1 日或购买日重置，以账户显示为准），未用完的流量不结转到下月",
+        "l": 2156
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 2157
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 2164
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android、路由器",
+      "l": 2165
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 2168
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 2169
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Hulu",
+        "HBO",
+        "Disney+",
+        "DAZN"
+      ],
+      "v": "Netflix、Hulu、HBO、Disney+、DAZN",
+      "l": 2177
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "v": "ChatGPT、Claude",
+      "l": 2178
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 2179
+    },
+    "coupon": {
+      "code": {
+        "v": "qq88",
+        "l": 2186
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 2187
+      },
+      "scope": {
+        "v": "BGP 智能优化·入门方案（120 GB/月，月付 ¥20）",
+        "l": 2188
+      },
+      "exclude": {
+        "v": "独享私人专线节点",
+        "l": 2189
+      },
+      "limit": {
+        "v": "新用户专享",
+        "l": 2190
+      }
+    },
+    "support": {
+      "v": "工单、Telegram",
+      "l": 2201
+    },
+    "supportTime": {
+      "v": "7×24 小时",
+      "l": 2202
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 2205
+    },
+    "refund": {
+      "level": "ask",
+      "v": "以客服答复为准",
+      "l": 2203
+    },
+    "trial": {
+      "level": "ask",
+      "v": "需联系客服询问",
+      "l": 2204
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 2206
+      }
+    ],
+    "fit": {
+      "v": "流量需求大的人；确定长期用、愿意买长周期的人；需要独享 IP 的人；想在路由器上用的人。",
+      "l": 2083
+    },
+    "notFit": {
+      "v": "需要 5 个常用地区以外节点的人（其他地区要联系客服增加）；想看到明文退款规则的人（退款以客服答复为准）。",
+      "l": 2084
+    }
+  },
+  {
+    "name": "唯兔云",
+    "slug": "onlyrabbit",
+    "en": {
+      "v": "OnlyRabbit",
+      "l": 2274
+    },
+    "alias": {
+      "v": "V2云",
+      "l": 2275
+    },
+    "founded": {
+      "v": "2025 年",
+      "l": 2276
+    },
+    "introLine": 2249,
+    "link": "https://fast.v2yunvipaff.com/#/?code=j6Rl9xQZ",
+    "linkLine": 2277,
+    "tableLine": 21,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 2251
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 2251
+    },
+    "nodes": {
+      "v": "65",
+      "l": 2287
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国、马来西亚、欧洲，共 7 个地区，65 个节点",
+      "l": 2287
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10、美国 10、马来西亚 2、欧洲 3（欧洲为英国、德国、法国各 1 个）",
+      "l": 2288
+    },
+    "lineType": {
+      "v": "全 IPLC 专线；年付加强专线为 IEPL；另有备用直连节点",
+      "l": 2289
+    },
+    "protocol": {
+      "v": "VLESS、Shadowsocks",
+      "l": 2290
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 2291
+    },
+    "plans": [
+      {
+        "name": "普通版",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 19.9,
+          "quarter": 53.9,
+          "half": 101.9,
+          "year": 191.9
+        },
+        "line": 2308,
+        "limited": false
+      },
+      {
+        "name": "进阶版",
+        "gb": 200,
+        "traffic": "200 GB",
+        "prices": {
+          "month": 29.9,
+          "quarter": 80.9,
+          "half": 152.9,
+          "year": 286.9
+        },
+        "line": 2309,
+        "limited": false
+      },
+      {
+        "name": "专业版",
+        "gb": 500,
+        "traffic": "500 GB",
+        "prices": {
+          "month": 59.9,
+          "quarter": 161.9,
+          "half": 305.9,
+          "year": 547.9
+        },
+        "line": 2310,
+        "limited": false
+      },
+      {
+        "name": "至尊版",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "prices": {
+          "month": 119.9,
+          "quarter": 323.9,
+          "half": 611.9,
+          "year": 1150.9
+        },
+        "line": 2311,
+        "limited": false
+      },
+      {
+        "name": "节假日限时",
+        "gb": 100,
+        "traffic": "100 GB",
+        "prices": {
+          "month": 14.9,
+          "quarter": 40.9,
+          "half": 75.9,
+          "year": 149.9
+        },
+        "line": 2312,
+        "limited": true
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付版限量款（全 IPLC 专线）",
+        "gb": 45,
+        "traffic": "45 GB",
+        "price": 79.9,
+        "raw": "45 GB/月，¥79.9/年",
+        "line": 2318
+      },
+      {
+        "name": "年付加强专线（IEPL）",
+        "gb": 75,
+        "traffic": "75 GB",
+        "price": 120,
+        "raw": "75 GB/月，¥120/年",
+        "line": 2319
+      }
+    ],
+    "packs": [
+      {
+        "name": "永久不限时",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 100,
+        "raw": "100 GB，¥100",
+        "line": 2322
+      },
+      {
+        "name": "永久不限时",
+        "gb": 200,
+        "traffic": "200 GB",
+        "price": 160,
+        "raw": "200 GB，¥160",
+        "line": 2323
+      },
+      {
+        "name": "永久不限时",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 340,
+        "raw": "500 GB，¥340（续费重置 9 折）",
+        "line": 2324
+      }
+    ],
+    "custom": [],
+    "discounts": {
+      "year": {
+        "v": 0.8,
+        "l": 2315
+      },
+      "y2": {
+        "v": 0.7,
+        "l": 2315
+      },
+      "y3": {
+        "v": 0.6,
+        "l": 2315
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量每月重置，未用完的流量不结转到下月",
+        "l": 2329
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 2330
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 2337
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android",
+      "l": 2338
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 2341
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 2342
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Hulu",
+        "HBO",
+        "Disney+",
+        "HUGO"
+      ],
+      "v": "Netflix、Hulu、HBO、Disney+、HUGO",
+      "l": 2349
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Gemini",
+      "l": 2350
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 2351
+    },
+    "coupon": {
+      "code": {
+        "v": "rabbit",
+        "l": 2358
+      },
+      "discount": {
+        "v": "9 折",
+        "l": 2359
+      },
+      "scope": {
+        "v": "普通版、进阶版、专业版、至尊版",
+        "l": 2360
+      },
+      "exclude": {
+        "v": "年付版限量款、年付加强专线",
+        "l": 2361
+      },
+      "limit": {
+        "v": "新用户专享",
+        "l": 2362
+      }
+    },
+    "support": {
+      "v": "在线客服",
+      "l": 2372
+    },
+    "supportTime": {
+      "v": "全天在线",
+      "l": 2373
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 2376
+    },
+    "refund": {
+      "level": "ask",
+      "v": "依实际订单处理，不公布固定比例和期限",
+      "l": 2374
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用，可购买普通版月付套餐体验",
+      "l": 2375
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 2377
+      }
+    ],
+    "fit": {
+      "v": "预算有限、精打细算的人；个人、家庭或小团队；偶尔需要马来西亚或欧洲节点的人。",
+      "l": 2257
+    },
+    "notFit": {
+      "v": "想靠优惠码大幅省钱的人（优惠码是 9 折）；希望退款有明确标准的人（退款按实际订单处理，不公布固定比例和期限）。",
+      "l": 2258
+    }
+  },
+  {
+    "name": "灵猫网络",
+    "slug": "civetnet",
+    "en": {
+      "v": "CivetNet",
+      "l": 2445
+    },
+    "alias": {
+      "v": "灵猫",
+      "l": 2446
+    },
+    "founded": {
+      "v": "2026 年",
+      "l": 2447
+    },
+    "introLine": 2420,
+    "link": "https://vip02.civetaff.com/#/?code=V5tYYZpW",
+    "linkLine": 2448,
+    "tableLine": 22,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 2422
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 2422
+    },
+    "nodes": {
+      "v": "50",
+      "l": 2458
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "l": 2458
+    },
+    "regionNodes": {
+      "v": "香港 15、台湾 5、日本 10、新加坡 10、美国 10",
+      "l": 2459
+    },
+    "lineType": {
+      "v": "全 IPLC 专线",
+      "l": 2460
+    },
+    "protocol": {
+      "v": "Shadowsocks、VLESS",
+      "l": 2461
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 2462
+    },
+    "plans": [
+      {
+        "name": "Small",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 65,
+          "year": 195
+        },
+        "line": 2475,
+        "limited": false
+      },
+      {
+        "name": "Big",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 45,
+          "quarter": 125,
+          "year": 295
+        },
+        "line": 2476,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "年付小包",
+        "gb": 45,
+        "traffic": "45 GB",
+        "price": 85,
+        "raw": "45 GB/月，¥85/年",
+        "line": 2482
+      }
+    ],
+    "packs": [],
+    "custom": [
+      {
+        "name": "大流量定制（直播、电商专线）",
+        "gb": null,
+        "traffic": null,
+        "price": 999,
+        "raw": "¥999/月，细节以客服报价为准",
+        "line": 2485
+      }
+    ],
+    "discounts": {},
+    "noHalf": 2479,
+    "rules": [
+      {
+        "v": "按订单日每月自动重置流量",
+        "l": 2490
+      },
+      {
+        "v": "流量用完可购买加油包补充",
+        "l": 2491
+      },
+      {
+        "v": "不限速，最大带宽 1000Mbps",
+        "l": 2492
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 2499
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android",
+      "l": 2500
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 2503
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 2504
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Hulu",
+        "HBO",
+        "Disney+",
+        "HUGO"
+      ],
+      "v": "Netflix、Hulu、HBO、Disney+、HUGO",
+      "l": 2511
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Gemini",
+      "l": 2512
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 2513
+    },
+    "coupon": {
+      "code": {
+        "v": "lingmao",
+        "l": 2520
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 2521
+      },
+      "scope": {
+        "v": "Small、Big",
+        "l": 2522
+      },
+      "exclude": {
+        "v": "年付小包",
+        "l": 2523
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "在线客服、工单（增加节点需提交工单）",
+      "l": 2533
+    },
+    "supportTime": {
+      "v": "全天在线",
+      "l": 2534
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信"
+      ],
+      "contact": [],
+      "v": "支付宝、微信",
+      "l": 2537
+    },
+    "refund": {
+      "level": "ask",
+      "v": "未公布正式退款条款，需咨询客服",
+      "l": 2535
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 2536
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 2538
+      }
+    ],
+    "fit": {
+      "v": "打算长期使用、愿意年付的人；多设备用户；需要直播、电商定制线路的人。",
+      "l": 2428
+    },
+    "notFit": {
+      "v": "想在很多档位里细挑的人（主力套餐只有两档）；买之前想看到正式退款条款的人（官方未公布，需要咨询客服）。",
+      "l": 2429
+    }
+  },
+  {
+    "name": "跨界云",
+    "slug": "kuajie",
+    "en": {
+      "v": "KuaJie",
+      "l": 2606
+    },
+    "alias": {
+      "v": "跨界",
+      "l": 2607
+    },
+    "founded": {
+      "v": "2023 年",
+      "l": 2608
+    },
+    "introLine": 2581,
+    "link": "https://vip02.kuajieaff.com/#/?code=RRYaGiux",
+    "linkLine": 2609,
+    "tableLine": 23,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 2583
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 2583
+    },
+    "nodes": {
+      "v": "50",
+      "l": 2619
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "l": 2619
+    },
+    "regionNodes": {
+      "v": "香港 15、台湾 5、日本 10、新加坡 10、美国 10",
+      "l": 2620
+    },
+    "lineType": {
+      "v": "IPLC 专线",
+      "l": 2621
+    },
+    "protocol": {
+      "v": "VLESS、Trojan、Shadowsocks",
+      "l": 2622
+    },
+    "rate": {
+      "v": "所有节点 1x 倍率",
+      "l": 2623
+    },
+    "plans": [
+      {
+        "name": "轻云 Lite",
+        "gb": 120,
+        "traffic": "120 GB",
+        "prices": {
+          "month": 20,
+          "quarter": 54,
+          "year": 192
+        },
+        "line": 2638,
+        "limited": false
+      },
+      {
+        "name": "跃云 Leap",
+        "gb": 330,
+        "traffic": "330 GB",
+        "prices": {
+          "month": 40,
+          "year": 384
+        },
+        "line": 2639,
+        "limited": false
+      },
+      {
+        "name": "凌云 Soar",
+        "gb": 830,
+        "traffic": "830 GB",
+        "prices": {
+          "month": 90,
+          "year": 864
+        },
+        "line": 2640,
+        "limited": false
+      },
+      {
+        "name": "无界 Infinity",
+        "gb": 1800,
+        "traffic": "1800 GB",
+        "prices": {
+          "month": 130,
+          "year": 1248
+        },
+        "line": 2641,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "跨界年付版",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年",
+        "line": 2644
+      }
+    ],
+    "packs": [],
+    "custom": [],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐从购买日起按月重置流量，未用完的流量不结转到下月",
+        "l": 2649
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 2650
+      }
+    ],
+    "devices": {
+      "v": "不限登录设备数",
+      "l": 2657
+    },
+    "systems": {
+      "v": "Windows 10 及以上、macOS 10.15 及以上、iOS 12.0 及以上、Android 5.0 及以上",
+      "l": 2658
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 2661
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 2662
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Hulu",
+        "HBO",
+        "Disney+",
+        "DAZN"
+      ],
+      "v": "Netflix、Hulu、HBO、Disney+、DAZN",
+      "l": 2670
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "v": "ChatGPT、Gemini、Claude",
+      "l": 2671
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 2672
+    },
+    "coupon": {
+      "code": {
+        "v": "kuajie",
+        "l": 2679
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 2680
+      },
+      "scope": {
+        "v": "全部周期套餐",
+        "l": 2681
+      },
+      "exclude": null,
+      "limit": {
+        "v": "新用户专享",
+        "l": 2682
+      }
+    },
+    "support": {
+      "v": "在线客服",
+      "l": 2693
+    },
+    "supportTime": {
+      "v": "上班时间可咨询",
+      "l": 2694
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信"
+      ],
+      "contact": [],
+      "v": "支付宝、微信",
+      "l": 2697
+    },
+    "refund": {
+      "level": "ask",
+      "v": "可通过工单申请，以客服答复为准",
+      "l": 2695
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 2696
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 2698
+      }
+    ],
+    "fit": {
+      "v": "重度流量用户；多设备、多人共用的人；想先花 ¥20 小额试用的人。",
+      "l": 2589
+    },
+    "notFit": {
+      "v": "经常在晚上或周末需要找客服的人（客服在上班时间可咨询）；想买季付中高档套餐的人（跃云、凌云、无界没有季付）。",
+      "l": 2590
+    }
+  },
+  {
+    "name": "闪跃",
+    "slug": "flashleap",
+    "en": {
+      "v": "FlashLeap",
+      "l": 2766
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年",
+      "l": 2767
+    },
+    "introLine": 2741,
+    "link": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy",
+    "linkLine": 2768,
+    "tableLine": 24,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 2743
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 2743
+    },
+    "nodes": {
+      "v": "50",
+      "l": 2778
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，50 个节点",
+      "l": 2778
+    },
+    "regionNodes": {
+      "v": "香港 15、台湾 5、日本 10、新加坡 10、美国 10",
+      "l": 2779
+    },
+    "lineType": {
+      "v": "全 IPLC 专线",
+      "l": 2780
+    },
+    "protocol": {
+      "v": "VLESS",
+      "l": 2781
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 2782
+    },
+    "plans": [
+      {
+        "name": "闪动 Flicker",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 24,
+          "quarter": 64,
+          "year": 230
+        },
+        "line": 2797,
+        "limited": false
+      },
+      {
+        "name": "飞跃 Leap",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 44,
+          "quarter": 118,
+          "year": 422
+        },
+        "line": 2798,
+        "limited": false
+      },
+      {
+        "name": "瞬移 Teleport",
+        "gb": 600,
+        "traffic": "600 GB",
+        "prices": {
+          "month": 84,
+          "quarter": 226,
+          "year": 806
+        },
+        "line": 2799,
+        "limited": false
+      },
+      {
+        "name": "跃迁 Warp",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "prices": {
+          "month": 134,
+          "quarter": 369,
+          "year": 1315
+        },
+        "line": 2800,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "闪跃年付版",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年",
+        "line": 2803
+      }
+    ],
+    "packs": [],
+    "custom": [],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐流量按月重置",
+        "l": 2808
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 2809
+      }
+    ],
+    "devices": {
+      "v": "全套餐不限设备",
+      "l": 2816
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android、Linux",
+      "l": 2817
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 2820
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 2821
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO"
+      ],
+      "v": "Netflix、Disney+、HBO",
+      "l": 2829
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Claude、Gemini",
+      "l": 2830
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 2831
+    },
+    "coupon": {
+      "code": {
+        "v": "shanyue",
+        "l": 2838
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 2839
+      },
+      "scope": {
+        "v": "闪动、飞跃、瞬移、跃迁",
+        "l": 2840
+      },
+      "exclude": {
+        "v": "闪跃年付版",
+        "l": 2841
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "在线客服、工单",
+      "l": 2852
+    },
+    "supportTime": {
+      "v": "工单 24 小时内回复",
+      "l": 2853
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 2856
+    },
+    "refund": {
+      "level": "ask",
+      "v": "可通过工单申请，以客服答复为准",
+      "l": 2854
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 2855
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 2857
+      }
+    ],
+    "fit": {
+      "v": "长期高频使用 AI 工具或追剧的人；指定要 IPLC 线路的人；想一年付一次图省事的人；Linux 用户。",
+      "l": 2749
+    },
+    "notFit": {
+      "v": "常用台湾节点的人（台湾只有 5 个节点）；想先免费试用的人（没有免费试用）。",
+      "l": 2750
+    }
+  },
+  {
+    "name": "Sogo云",
+    "slug": "sogo",
+    "en": {
+      "v": "SOGO Cloud",
+      "l": 2925
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年",
+      "l": 2926
+    },
+    "introLine": 2900,
+    "link": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM",
+    "linkLine": 2927,
+    "tableLine": 25,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 2902
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 2902
+    },
+    "nodes": {
+      "v": "55",
+      "l": 2937
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，55 个节点",
+      "l": 2937
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 5、日本 10、新加坡 10、美国 10（其他地区需联系客服增加）",
+      "l": 2938
+    },
+    "lineType": {
+      "v": "IEPL 专线 + 三网 BGP 优化",
+      "l": 2939
+    },
+    "protocol": {
+      "v": "VLESS、Shadowsocks",
+      "l": 2940
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 2941
+    },
+    "plans": [
+      {
+        "name": "基础版",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 65,
+          "half": 120,
+          "year": 250
+        },
+        "line": 2960,
+        "limited": false
+      },
+      {
+        "name": "优选版",
+        "gb": 350,
+        "traffic": "350 GB",
+        "prices": {
+          "month": 45,
+          "quarter": 125,
+          "half": 245,
+          "year": 485
+        },
+        "line": 2961,
+        "limited": false
+      },
+      {
+        "name": "强化版",
+        "gb": 550,
+        "traffic": "550 GB",
+        "prices": {
+          "month": 80,
+          "quarter": 230,
+          "half": 450,
+          "year": 850
+        },
+        "line": 2962,
+        "limited": false
+      },
+      {
+        "name": "顶配版",
+        "gb": 1100,
+        "traffic": "1100 GB",
+        "prices": {
+          "month": 150,
+          "quarter": 440,
+          "half": 870,
+          "year": 1750
+        },
+        "line": 2963,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "小包·年付版",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 98,
+        "raw": "60 GB/月，¥98/年",
+        "line": 2966
+      }
+    ],
+    "packs": [
+      {
+        "name": "基础餐不限时版",
+        "gb": 120,
+        "traffic": "120 GB",
+        "price": 120,
+        "raw": "120 GB，¥120",
+        "line": 2969
+      },
+      {
+        "name": "优选餐不限时版",
+        "gb": 250,
+        "traffic": "250 GB",
+        "price": 220,
+        "raw": "250 GB，¥220",
+        "line": 2970
+      },
+      {
+        "name": "强化餐不限时版",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 450,
+        "raw": "500 GB，¥450",
+        "line": 2971
+      },
+      {
+        "name": "至尊餐不限时版",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "price": 850,
+        "raw": "1000 GB，¥850",
+        "line": 2972
+      }
+    ],
+    "custom": [],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "每 30 天刷新流量",
+        "l": 2977
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 2978
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 2985
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android、主流软路由",
+      "l": 2986
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 2989
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 2990
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO Max",
+        "Hulu",
+        "YouTube Premium"
+      ],
+      "v": "Netflix、Disney+、HBO Max、Hulu、YouTube Premium",
+      "l": 2998
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney"
+      ],
+      "v": "ChatGPT、Claude、Midjourney",
+      "l": 2999
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 3000
+    },
+    "coupon": {
+      "code": {
+        "v": "SOGO10000",
+        "l": 3007
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 3008
+      },
+      "scope": {
+        "v": "基础版（150 GB/月，月付 ¥25）",
+        "l": 3009
+      },
+      "exclude": null,
+      "limit": null
+    },
+    "support": {
+      "v": "工单",
+      "l": 3019
+    },
+    "supportTime": {
+      "v": "24 小时在线客服",
+      "l": 3020
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 3023
+    },
+    "refund": {
+      "level": "no",
+      "v": "不支持退款",
+      "l": 3021
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 3022
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 3024
+      }
+    ],
+    "fit": {
+      "v": "偶尔使用、用量忽多忽少的人；多设备用户；用软路由的人。",
+      "l": 2908
+    },
+    "notFit": {
+      "v": "担心买了不合适想退款的人（Sogo云不支持退款，也没有免费试用）；习惯找在线客服即时聊天的人（客服渠道是工单）。",
+      "l": 2909
+    }
+  },
+  {
+    "name": "星岛梦",
+    "slug": "stardream",
+    "en": {
+      "v": "StarDream",
+      "l": 3096
+    },
+    "alias": null,
+    "founded": {
+      "v": "2025 年 10 月",
+      "l": 3097
+    },
+    "introLine": 3067,
+    "link": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe",
+    "linkLine": 3098,
+    "tableLine": 26,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 3069
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 3069
+    },
+    "nodes": {
+      "v": "50+",
+      "l": 3108
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，50+ 个节点",
+      "l": 3108
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 5、日本 10、新加坡 10、美国 10",
+      "l": 3109
+    },
+    "lineType": {
+      "v": "IEPL / IPLC 专线",
+      "l": 3110
+    },
+    "protocol": {
+      "v": "Shadowsocks",
+      "l": 3111
+    },
+    "rate": {
+      "v": "全节点 1x 倍率",
+      "l": 3112
+    },
+    "plans": [
+      {
+        "name": "超量150G",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 75,
+          "half": 135,
+          "year": 240
+        },
+        "line": 3127,
+        "limited": false
+      },
+      {
+        "name": "进阶300G",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 50,
+          "quarter": 145,
+          "half": 270,
+          "year": 480
+        },
+        "line": 3128,
+        "limited": false
+      },
+      {
+        "name": "闪光500G",
+        "gb": 500,
+        "traffic": "500 GB",
+        "prices": {
+          "month": 70,
+          "quarter": 195,
+          "half": 385,
+          "year": 699
+        },
+        "line": 3129,
+        "limited": false
+      },
+      {
+        "name": "旗舰1T版",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "prices": {
+          "month": 130,
+          "quarter": 370,
+          "half": 699,
+          "year": 1249
+        },
+        "line": 3130,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "贴心小包（全 IPLC 专线）",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年",
+        "line": 3136
+      }
+    ],
+    "packs": [
+      {
+        "name": "永久不限时 100",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 100,
+        "raw": "100 GB，¥100",
+        "line": 3139
+      },
+      {
+        "name": "永久不限时 300",
+        "gb": 300,
+        "traffic": "300 GB",
+        "price": 300,
+        "raw": "300 GB，¥300",
+        "line": 3140
+      },
+      {
+        "name": "永久不限时 1TB",
+        "gb": 1000,
+        "traffic": "1000 GB",
+        "price": 600,
+        "raw": "1000 GB，¥600（续费 9 折）",
+        "line": 3141
+      }
+    ],
+    "custom": [
+      {
+        "name": "定制套餐",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月，细节以客服报价为准",
+        "line": 3144
+      }
+    ],
+    "discounts": {
+      "y2": {
+        "v": 0.7,
+        "l": 3133
+      },
+      "y3": {
+        "v": 0.6,
+        "l": 3133
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "每 30 天自动刷新流量",
+        "l": 3149
+      },
+      {
+        "v": "晚高峰不降速，单节点峰值至 2.5 Gbps（品牌说明）",
+        "l": 3150
+      }
+    ],
+    "devices": {
+      "v": "不限设备，电脑、手机、路由器可同时在线",
+      "l": 3157
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android",
+      "l": 3158
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 3161
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 3162
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO Max",
+        "YouTube",
+        "Spotify",
+        "Hulu",
+        "TikTok"
+      ],
+      "v": "Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu、TikTok",
+      "l": 3169
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Copilot",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Copilot、Gemini",
+      "l": 3170
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 3171
+    },
+    "coupon": {
+      "code": {
+        "v": "nmw888",
+        "l": 3178
+      },
+      "discount": {
+        "v": "9 折",
+        "l": 3179
+      },
+      "scope": {
+        "v": "超量150G（150 GB/月，月付 ¥25）",
+        "l": 3180
+      },
+      "exclude": {
+        "v": "贴心小包",
+        "l": 3181
+      },
+      "limit": {
+        "v": "新用户专享",
+        "l": 3182
+      }
+    },
+    "support": {
+      "v": "在线客服、工单",
+      "l": 3193
+    },
+    "supportTime": {
+      "v": "全天在线",
+      "l": 3194
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 3197
+    },
+    "refund": {
+      "level": "ask",
+      "v": "按订单及套餐条款执行，无固定无理由退款承诺",
+      "l": 3195
+    },
+    "trial": {
+      "level": "ask",
+      "v": "需联系客服询问能否试用",
+      "l": 3196
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 3198
+      }
+    ],
+    "fit": {
+      "v": "学生；多设备家庭或小团队；偶尔使用、想买不过期流量的人；想在路由器上用的人。",
+      "l": 3075
+    },
+    "notFit": {
+      "v": "想用优惠码省很多的人（优惠码是 9 折，用于入门档）；看重无理由退款的人（退款按订单及套餐条款执行，没有固定的无理由退款承诺）。",
+      "l": 3076
+    }
+  },
+  {
+    "name": "光速云",
+    "slug": "lightspeed",
+    "en": {
+      "v": "LightSpeed",
+      "l": 3266
+    },
+    "alias": null,
+    "founded": {
+      "v": "2020 年",
+      "l": 3267
+    },
+    "introLine": 3241,
+    "link": "https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A",
+    "linkLine": 3268,
+    "tableLine": 27,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 3243
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 3243
+    },
+    "nodes": {
+      "v": "60+",
+      "l": 3278
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国、马来西亚、英国、法国、德国、土耳其、泰国、巴西等，共 60+ 个节点",
+      "l": 3278
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 5、日本 10、新加坡 10、美国 10、马来西亚 2（其余地区官网未标数量）",
+      "l": 3279
+    },
+    "lineType": {
+      "v": "周期套餐与 147 永久套餐为全 IEPL 专线，轻量B版为全 IPLC 专线，定制套餐为全 IPLC 专线接入",
+      "l": 3281
+    },
+    "protocol": {
+      "v": "VLESS、Shadowsocks",
+      "l": 3282
+    },
+    "rate": {
+      "v": "全节点 1x 倍率，晚高峰不降速",
+      "l": 3283
+    },
+    "plans": [
+      {
+        "name": "极速A版",
+        "gb": 168,
+        "traffic": "168 GB",
+        "prices": {
+          "month": 25,
+          "quarter": 74,
+          "half": 94,
+          "year": 179
+        },
+        "line": 3298,
+        "limited": false
+      },
+      {
+        "name": "流光C版",
+        "gb": 268,
+        "traffic": "268 GB",
+        "prices": {
+          "month": 34,
+          "quarter": 96,
+          "half": 147,
+          "year": 249
+        },
+        "line": 3299,
+        "limited": false
+      },
+      {
+        "name": "量子B版",
+        "gb": 568,
+        "traffic": "568 GB",
+        "prices": {
+          "month": 68,
+          "quarter": 198,
+          "half": 375,
+          "year": 667
+        },
+        "line": 3300,
+        "limited": false
+      },
+      {
+        "name": "无界A版",
+        "gb": 938,
+        "traffic": "938 GB",
+        "prices": {
+          "month": 138,
+          "quarter": 398,
+          "half": 567,
+          "year": 998
+        },
+        "line": 3301,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "轻量B版（全 IPLC 专线）",
+        "gb": 69,
+        "traffic": "69 GB",
+        "price": 99,
+        "raw": "69 GB/月，¥99/年（从购买日起每 30 天自动刷新）",
+        "line": 3304
+      }
+    ],
+    "packs": [
+      {
+        "name": "致敬斯诺克 147 永久 C 套餐",
+        "gb": 247,
+        "traffic": "247 GB",
+        "price": 147,
+        "raw": "247 GB，¥147（一次性购买，不按周期刷新）",
+        "line": 3307
+      }
+    ],
+    "custom": [
+      {
+        "name": "定制套餐（美国原生家宽 IP，全 IPLC 专线接入）",
+        "gb": 500,
+        "traffic": "500 GB",
+        "price": 680,
+        "raw": "500 GB/月，¥680/月（纯净静态 IP；流量、带宽、线路与地区可按需配置，价格随配置调整，详情咨询客服）",
+        "line": 3310
+      }
+    ],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "周期套餐每 30 天自动刷新流量；轻量B版从购买日起每 30 天自动刷新",
+        "l": 3315
+      },
+      {
+        "v": "147 永久套餐为一次性流量包，不按周期刷新，流量永久不过期，用完为止",
+        "l": 3316
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 3317
+      },
+      {
+        "v": "单节点最高 2.5 Gbps（品牌说明）",
+        "l": 3318
+      }
+    ],
+    "devices": {
+      "v": "不限设备，电脑、手机、路由器可同时在线",
+      "l": 3325
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android、Linux",
+      "l": 3326
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 3329
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 3330
+    },
+    "streaming": {
+      "list": [
+        "YouTube",
+        "Netflix",
+        "Disney+",
+        "Hulu",
+        "HBO",
+        "TikTok"
+      ],
+      "v": "YouTube、Netflix、Disney+、Hulu、HBO、TikTok",
+      "l": 3338
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "v": "ChatGPT、Gemini",
+      "l": 3339
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 3340
+    },
+    "coupon": {
+      "code": {
+        "v": "AMM",
+        "l": 3347
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 3348
+      },
+      "scope": {
+        "v": "极速A版（168 GB/月，月付 ¥25）",
+        "l": 3349
+      },
+      "exclude": {
+        "v": "年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+        "l": 3350
+      },
+      "limit": {
+        "v": "新用户专享",
+        "l": 3351
+      }
+    },
+    "support": {
+      "v": "工单、Telegram",
+      "l": 3362
+    },
+    "supportTime": {
+      "v": "7×24 小时运维支持",
+      "l": 3363
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 3366
+    },
+    "refund": {
+      "level": "partial",
+      "v": "特殊商品不支持退款",
+      "l": 3364
+    },
+    "trial": {
+      "level": "none",
+      "v": "无免费试用",
+      "l": 3365
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 3368
+      }
+    ],
+    "fit": {
+      "v": "看重每 GB 单价的人；需要多个出口地区的人；需要美国固定家宽 IP 的人；Linux 和路由器用户。",
+      "l": 3249
+    },
+    "notFit": {
+      "v": "想用优惠码买年付的人（优惠码不适用于年付）；想先免费试用的人（没有免费试用，特殊商品还不支持退款）。",
+      "l": 3250
+    }
+  },
+  {
+    "name": "神行加速",
+    "slug": "shenxing",
+    "en": {
+      "v": "ShenXing（ShenXingYun）",
+      "l": 3436
+    },
+    "alias": null,
+    "founded": {
+      "v": "2026 年 9 月",
+      "l": 3437
+    },
+    "introLine": 3411,
+    "link": "https://a01vipaff.shenxingaff.com/#/?code=jPcNagIs",
+    "linkLine": 3438,
+    "tableLine": 28,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 3413
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 3413
+    },
+    "nodes": {
+      "v": "50+",
+      "l": 3448
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国，共 5 个地区，50+ 个节点",
+      "l": 3448
+    },
+    "regionNodes": {
+      "v": "香港 20、台湾 10、日本 10、新加坡 10，另有美国节点",
+      "l": 3449
+    },
+    "lineType": {
+      "v": "IPLC 专线",
+      "l": 3450
+    },
+    "protocol": {
+      "v": "BGP 三网优化，VLESS 协议",
+      "l": 3451
+    },
+    "rate": {
+      "v": "全节点 1x 倍率，晚高峰不限速",
+      "l": 3452
+    },
+    "plans": [
+      {
+        "name": "神行·性价比包",
+        "gb": 100,
+        "traffic": "100 GB",
+        "prices": {
+          "month": 19.88,
+          "quarter": 53.88,
+          "half": 101.88,
+          "year": 190.88
+        },
+        "line": 3467,
+        "limited": false
+      },
+      {
+        "name": "神行·基础包",
+        "gb": 150,
+        "traffic": "150 GB",
+        "prices": {
+          "month": 24.88,
+          "quarter": 67.88,
+          "half": 126.88,
+          "year": 238.88
+        },
+        "line": 3468,
+        "limited": false
+      },
+      {
+        "name": "神行·进阶包",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 38.88,
+          "quarter": 104.88,
+          "half": 198.88,
+          "year": 373.88
+        },
+        "line": 3469,
+        "limited": false
+      },
+      {
+        "name": "神行·尊享包",
+        "gb": 666,
+        "traffic": "666 GB",
+        "prices": {
+          "month": 68.88,
+          "quarter": 185.88,
+          "half": 351.88,
+          "year": 661.88
+        },
+        "line": 3470,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "神行·年付特惠版",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年（折合 ¥8/月；不参与 7 折优惠）",
+        "line": 3473
+      }
+    ],
+    "packs": [
+      {
+        "name": "神行·不限时小包",
+        "gb": 100,
+        "traffic": "100 GB",
+        "price": 99,
+        "raw": "100 GB，¥99",
+        "line": 3476
+      },
+      {
+        "name": "神行·不限时大包",
+        "gb": 333,
+        "traffic": "333 GB",
+        "price": 298,
+        "raw": "333 GB，¥298",
+        "line": 3477
+      },
+      {
+        "name": "神行·不限时至尊包",
+        "gb": 555,
+        "traffic": "555 GB",
+        "price": 489,
+        "raw": "555 GB，¥489",
+        "line": 3478
+      }
+    ],
+    "custom": [],
+    "discounts": {},
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "年付特惠版从购买日起每 30 天自动刷新流量",
+        "l": 3483
+      },
+      {
+        "v": "不限速，官标最高 500Mbps",
+        "l": 3484
+      }
+    ],
+    "devices": {
+      "v": "全部套餐不限设备",
+      "l": 3491
+    },
+    "systems": {
+      "v": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+      "l": 3492
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 3495
+    },
+    "subscription": {
+      "v": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "l": 3496
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "YouTube"
+      ],
+      "v": "Netflix、Disney+、YouTube",
+      "l": 3505
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "v": "ChatGPT、Gemini、Claude",
+      "l": 3506
+    },
+    "mediaNote": {
+      "v": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+      "l": 3507
+    },
+    "coupon": {
+      "code": {
+        "v": "sx0077",
+        "l": 3516
+      },
+      "discount": {
+        "v": "7 折",
+        "l": 3517
+      },
+      "scope": {
+        "v": "神行·性价比包、基础包、进阶包、尊享包",
+        "l": 3518
+      },
+      "exclude": {
+        "v": "神行·年付特惠版、不限时流量包",
+        "l": 3520
+      },
+      "limit": {
+        "v": "新客专享（请勿与客户端识别码 xs0077 混淆）",
+        "l": 3519
+      }
+    },
+    "support": {
+      "v": "面板内在线客服与工单、Telegram 交流群",
+      "l": 3531
+    },
+    "supportTime": null,
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信支付、USDT",
+      "l": 3534
+    },
+    "refund": {
+      "level": "ask",
+      "v": "退款条款未公开",
+      "l": 3532
+    },
+    "trial": {
+      "level": "none",
+      "v": "不提供免费试用，可购买 ¥19.88/月、100 GB 的性价比包付费体验",
+      "l": 3533
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 3535
+      },
+      {
+        "v": "官网域名可能不定期更换，请从推广链接进入，不要自行搜索",
+        "l": 3536
+      }
+    ],
+    "fit": {
+      "v": "关注每 GB 单价的人；偶尔使用的人；多设备用户；想用原生家宽 IP 的人。",
+      "l": 3419
+    },
+    "notFit": {
+      "v": "看重退款保障的人（退款条款未公开，也不提供免费试用）；对带宽上限要求高的人（官方标注最高 500 Mbps）。",
+      "l": 3420
+    }
+  },
+  {
+    "name": "U1S1",
+    "slug": "u1s1",
+    "en": {
+      "v": "U1S1",
+      "l": 4014
+    },
+    "alias": {
+      "v": "有一说一",
+      "l": 4015
+    },
+    "founded": {
+      "v": "2023 年",
+      "l": 4016
+    },
+    "introLine": 4004,
+    "link": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
+    "linkLine": 4017,
+    "tableLine": null,
+    "checked": {
+      "v": "2026-12-09",
+      "l": 4008
+    },
+    "updated": {
+      "v": "2026-12-23",
+      "l": 4008
+    },
+    "nodes": {
+      "v": "66",
+      "l": 4025
+    },
+    "regions": {
+      "v": "香港、台湾、日本、新加坡、美国、马来西亚、俄罗斯，共 7 个地区，66 个节点",
+      "l": 4025
+    },
+    "regionNodes": {
+      "v": "香港 20、美国 14、日本 14、新加坡 10、台湾 5、马来西亚 2、俄罗斯 1",
+      "l": 4026
+    },
+    "lineType": {
+      "v": "BGP 三网智能优化 + IEPL 专线出口",
+      "l": 4027
+    },
+    "protocol": {
+      "v": "Shadowsocks、VLESS",
+      "l": 4028
+    },
+    "rate": {
+      "v": "1x 倍率",
+      "l": 4029
+    },
+    "plans": [
+      {
+        "name": "普通人真够了包",
+        "gb": 120,
+        "traffic": "120 GB",
+        "prices": {
+          "month": 20,
+          "quarter": 54,
+          "half": 102,
+          "year": 192
+        },
+        "line": 4035,
+        "limited": false
+      },
+      {
+        "name": "你以为用不到包",
+        "gb": 300,
+        "traffic": "300 GB",
+        "prices": {
+          "month": 40,
+          "quarter": 108,
+          "half": 204,
+          "year": 384
+        },
+        "line": 4036,
+        "limited": false
+      },
+      {
+        "name": "瘾大就拉满包",
+        "gb": 700,
+        "traffic": "700 GB",
+        "prices": {
+          "month": 100,
+          "quarter": 270,
+          "half": 510,
+          "year": 960
+        },
+        "line": 4037,
+        "limited": false
+      },
+      {
+        "name": "我全都要包",
+        "gb": 1500,
+        "traffic": "1500 GB",
+        "prices": {
+          "month": 180,
+          "quarter": 486,
+          "half": 918,
+          "year": 1728
+        },
+        "line": 4038,
+        "limited": false
+      }
+    ],
+    "yearly": [
+      {
+        "name": "就是好用包",
+        "gb": 60,
+        "traffic": "60 GB",
+        "price": 96,
+        "raw": "60 GB/月，¥96/年",
+        "line": 4044
+      }
+    ],
+    "packs": [],
+    "custom": [
+      {
+        "name": "定制包",
+        "gb": null,
+        "traffic": null,
+        "price": 600,
+        "raw": "流量按需定制，¥600/月",
+        "line": 4047
+      }
+    ],
+    "discounts": {
+      "quarter": {
+        "v": 0.9,
+        "l": 4041
+      },
+      "half": {
+        "v": 0.85,
+        "l": 4041
+      },
+      "year": {
+        "v": 0.8,
+        "l": 4041
+      }
+    },
+    "noHalf": null,
+    "rules": [
+      {
+        "v": "每自然月自动重置流量",
+        "l": 4052
+      },
+      {
+        "v": "所有套餐不限速",
+        "l": 4053
+      }
+    ],
+    "devices": {
+      "v": "不限同时在线设备数",
+      "l": 4058
+    },
+    "systems": {
+      "v": "Windows、macOS、iOS、Android、路由器",
+      "l": 4059
+    },
+    "thirdParty": {
+      "v": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "l": 4062
+    },
+    "subscription": {
+      "v": "购买套餐后联系客服，即可开通第三方客户端使用",
+      "l": 4063
+    },
+    "streaming": {
+      "list": [
+        "Netflix",
+        "Disney+",
+        "HBO",
+        "DAZN"
+      ],
+      "v": "Netflix、Disney+、HBO、DAZN",
+      "l": 4070
+    },
+    "ai": {
+      "list": [
+        "ChatGPT",
+        "Claude",
+        "Midjourney"
+      ],
+      "v": "ChatGPT、Claude、Midjourney",
+      "l": 4071
+    },
+    "mediaNote": {
+      "v": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+      "l": 4072
+    },
+    "coupon": {
+      "code": {
+        "v": "U1S1",
+        "l": 4077
+      },
+      "discount": {
+        "v": "8 折",
+        "l": 4078
+      },
+      "scope": {
+        "v": "普通人真够了包（120 GB/月，月付 ¥20）",
+        "l": 4079
+      },
+      "exclude": {
+        "v": "就是好用包",
+        "l": 4080
+      },
+      "limit": null
+    },
+    "support": {
+      "v": "工单、在线客服",
+      "l": 4086
+    },
+    "supportTime": {
+      "v": "工作时间在线",
+      "l": 4087
+    },
+    "payments": {
+      "direct": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "contact": [],
+      "v": "支付宝、微信、USDT",
+      "l": 4090
+    },
+    "refund": {
+      "level": "ask",
+      "v": "需通过工单咨询",
+      "l": 4088
+    },
+    "trial": {
+      "level": "ask",
+      "v": "建议先联系客服，再购买小额套餐试用",
+      "l": 4089
+    },
+    "antiFraud": [
+      {
+        "v": "只通过官网注册购买，价格与优惠以结算页为准",
+        "l": 4091
+      }
+    ],
+    "fit": {
+      "v": "流量用得多的人、需要多出口地区的人、多台设备一起用的人",
+      "l": 4020
+    }
+  }
+]

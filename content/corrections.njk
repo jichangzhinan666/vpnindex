@@ -1,0 +1,19 @@
+---
+layout: page.njk
+permalink: /corrections/
+crumb: 更正与待核实
+title: 更正与待核实
+description: 整理资料时发现的矛盾都列在这里，包括节点数对不上、折扣与价格不符、说明与字段不一致等。每一处都写明两种写法、本站的答案和依据；现有材料无法定论的，单独列出还缺哪一项资料，不用推测代替。
+---
+{% set solved = discrepancies | kind("resolved") %}{% set pending = discrepancies | kind("open") %}
+<p data-src="COUNT:discrepancies; COUNT:discrepancies.resolved; COUNT:discrepancies.open">共 {{ discrepancies.length }} 处矛盾，{{ solved.length }} 处已有答案，{{ pending.length }} 处待品牌确认。答案来自资料原文、截图、较早的记录与计算，不是品牌的正式答复；价格与条款以结算页和平台条款为准。</p>
+{% import "macros.njk" as m %}
+<h2>已有答案</h2>
+{% for d in solved | byName("brand") %}{{ m.diff(d) }}{% endfor %}
+<h2>待品牌确认</h2>
+{% for d in pending | byName("brand") %}{{ m.diff(d) }}{% endfor %}
+<h2>更新日志</h2>
+<p>只记录真实发生的改动，日期是改动当天，不会自动刷新。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="更新日志，可横向滚动"><table><thead><tr><th scope="col">日期</th><th scope="col">类型</th><th scope="col">改了什么</th><th scope="col">依据</th></tr></thead><tbody>{% for x in changelog %}<tr data-src="META"><td><time datetime="{{ x.date }}">{{ x.date }}</time></td><td>{{ x.type }}</td><td>{{ x.text }}</td><td>{{ x.source }}</td></tr>{% endfor %}</tbody></table></div>
+<h2>发现错误怎么办</h2>
+<p>如果你看到的价格或条款与这里不同，请以结算页和平台条款为准。本站的联系方式还没有确定，确定后会写在<a href="/about/">运营者与关系</a>页。</p>

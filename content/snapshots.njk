@@ -1,0 +1,23 @@
+---
+layout: page.njk
+permalink: /snapshots/
+crumb: 测速快照
+title: 机场测速截图：六条快照与局限
+description: 机场测速截图只代表某一次测试。本页收录六张截图的读数、测试类型和局限，按指标分成带宽与延迟两组，组内按名称排列，不比较、不排名。没有响应的节点只写该次测试未响应，不推断能否使用。
+---
+{% import "macros.njk" as m %}
+<p>六张图都由资料提供方整理，本站没有复测。图上没有写测试日期、测试地点和本地宽带，所以不能用来判断哪一家更快。读法见<a href="/guides/speed-snapshot/">测速截图怎么读</a>，自己测试的方法见<a href="/nodes/">节点怎么比较</a>。</p>
+<h2>六张图能不能放在一起比</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="截图可比性，可横向滚动"><table><thead><tr><th scope="col">品牌</th><th scope="col">测的是什么</th><th scope="col">有响应 / 收录</th><th scope="col">整理日期</th><th scope="col">测试日期与地点</th><th scope="col">能和谁比</th></tr></thead><tbody>
+{% for s in snapshots | byName("brand") %}<tr data-src="S:{{ s.id }}"><td><a href="#{{ s.id }}">{{ s.brand }}</a></td><td>{{ s.metric }}</td><td>{% if s.total %}{{ s.ok }} / {{ s.total }}{% else %}五个地区各一次{% endif %}</td><td>{{ s.compiled }}</td><td>图上没有写</td><td>{% if s.kind == "bandwidth" %}没有同类截图，不能比较{% else %}只能对照响应情况，不能比快慢{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+<h2>带宽测试</h2>
+{% for s in snapshots | kind("bandwidth") | byName("brand") %}
+<section class="snap" id="{{ s.id }}">{{ m.shot(s) }}<div class="info"><h3><a href="/brands/{{ s.id }}/">{{ s.brand }}</a></h3>{{ m.shotInfo(s) }}{{ m.readings(s) }}<p><strong>局限：</strong>{{ s.limit }}{{ s.conditions }}。</p></div></section>
+{% endfor %}
+<h2>客户端延迟</h2>
+{% for s in snapshots | kind("latency") | byName("brand") %}
+<section class="snap" id="{{ s.id }}">{{ m.shot(s) }}<div class="info"><h3><a href="/brands/{{ s.id }}/">{{ s.brand }}</a></h3>{{ m.shotInfo(s) }}{{ m.readings(s) }}<p><strong>局限：</strong>{{ s.limit }}{{ s.conditions }}。</p></div></section>
+{% endfor %}
+<h2>没有采用的截图</h2>
+<p>运营者的文件夹里另有三张图，没有收录。一张的序号错乱、文字重叠，看起来被改动过；另外两张来自另一种批量测速工具，记的是平均与最高速度，和现有六张口径不同，暂不采用。没有截图的品牌，品牌页会写明“暂无可核实的测速资料”。</p>

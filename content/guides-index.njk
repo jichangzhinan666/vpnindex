@@ -1,0 +1,15 @@
+---
+layout: page.njk
+permalink: /guides/
+crumb: 指南
+title: 机场指南：从选购到代理知识
+description: 机场指南分成两组：一组讲怎么选、怎么算、怎么付款，一组讲网络代理、VPN、Clash 客户端和节点的关系。每篇只回答一个问题，结论都附有资料依据，没有依据的地方会直接写明资料未公布。
+---
+{% macro list(pages) %}<ul class="stories">{% for p in pages %}<li><a href="{{ p.url }}"><b>{{ p.data.title }}</b><span>{{ p.data.description }}</span></a></li>{% endfor %}</ul>{% endmacro %}
+{% set all = collections.guide | sort(false, false, "data.order") %}
+<h2>买之前</h2>
+<p>流量、价格、付款、退款和测速，按下单的顺序读。</p>
+{{ list(all.slice(0, 6)) }}
+<h2>先弄懂</h2>
+<p>代理、VPN、客户端和节点各是什么，以及免费资源的风险。</p>
+{{ list(all.slice(6)) }}

@@ -1,0 +1,8 @@
+[
+  { "id": "mdn-proxy", "title": "MDN：Proxy server 词条", "url": "https://developer.mozilla.org/en-US/docs/Glossary/Proxy_server", "checked": "2026-12-29", "kind": "doc" },
+  { "id": "mdn-tunnel", "title": "MDN：Proxy servers and tunneling", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling", "checked": "2026-12-29", "kind": "doc" },
+  { "id": "cvr", "title": "Clash Verge Rev", "url": "https://github.com/clash-verge-rev/clash-verge-rev", "checked": "2026-12-29", "kind": "client", "systems": "Windows、macOS、Linux", "protocols": "说明页没有列出；写明内置 mihomo 内核", "note": "说明页带有第三方机场的广告，与本站无关" },
+  { "id": "v2rayng", "title": "v2rayNG", "url": "https://github.com/2dust/v2rayNG", "checked": "2026-12-29", "kind": "client", "systems": "Android", "protocols": "说明页没有列出；写明支持 Xray 与 v2fly 内核", "note": "只有安卓版，桌面端是另一个项目" },
+  { "id": "hiddify", "title": "Hiddify", "url": "https://github.com/hiddify/hiddify-app", "checked": "2026-12-29", "kind": "client", "systems": "Windows、macOS、Linux、iOS、Android", "protocols": "VLESS、VMess、Trojan、Shadowsocks 等", "note": "自带第三方免费配置，与你购买的机场无关" },
+  { "id": "shadowrocket", "title": "Shadowrocket（小火箭）", "url": "https://apps.apple.com/us/app/shadowrocket/id932747118", "checked": "2026-12-29", "kind": "client", "systems": "iOS、iPadOS，另有 macOS 等苹果平台", "protocols": "版本说明中提到 VLESS、VMess、Shadowsocks、Trojan", "note": "付费应用，说明中写明不含任何代理服务或服务器" }
+]

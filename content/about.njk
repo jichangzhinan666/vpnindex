@@ -1,0 +1,15 @@
+---
+layout: page.njk
+permalink: /about/
+crumb: 运营者与关系
+noindex: true
+title: 运营者与关系披露
+description: 本页说明本站与机场品牌之间的推广关系，以及哪些信息还没有确认。运营者名称、所在地区和推广协议的细节尚待提供，确认之前不作任何陈述。读者的权利与价格，以各平台结算页和条款为准。
+---
+<h2>与机场品牌的关系</h2>
+<p>{{ site.disclosure }}</p>
+<p>品牌页会写明与该品牌的关系。{% if relations.owned.length %}自营品牌：{{ relations.owned | join("、") }}。{{ relations.ownedText }}{% else %}目前二十一家都是推广合作：本站使用它们的推广链接，读者购买后本站可能获得佣金。{% endif %}</p>
+<h2>还没有确认的信息</h2>
+<ul><li>运营者名称与联系方式<span class="tag">待提供</span></li><li>推广协议与每条链接的归属<span class="tag">待提供</span></li><li>目标读者所在地与服务器地区的合规结论<span class="tag">待提供</span></li></ul>
+<h2>隐私</h2>
+<p>本站不设账号，不使用统计脚本，工具的输入只在你的浏览器里计算，不会发送。唯一保存在本机的是付款前检查的勾选状态，它不含个人信息，点“全部清空”就会删除。</p>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}｜{{ site.name }}</title>
+<meta name="description" content="{{ description }}">
+{% if not open or noindex %}<meta name="robots" content="noindex, follow">{% endif %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="{{ "article" if kind == "article" else "website" }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ site.url }}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+{% if kind == "article" %}<script src="/assets/progress.js" defer></script>{% endif %}
+<script type="application/ld+json">{{ { page: page, kind: kind, title: title, description: description, section: section, crumb: crumb, updated: updated } | ld | safe }}</script>
+</head>
+<body class="{{ skin or 'news' }}">
+<a class="skip" href="#main">跳到正文</a>
+{% if kind == "article" %}<div class="progress" aria-hidden="true"><i id="progress"></i></div>{% endif %}
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="/"><b>{{ site.name }}</b><span>{{ site.tagline }}</span></a>
+    <nav aria-label="主导航"><ul>{% for n in site.nav %}<li><a href="{{ n.url }}"{% if page.url == n.url %} aria-current="page"{% elif page.url.startsWith(n.url) or (section and section.url == n.url) %} aria-current="true"{% endif %}>{{ n.label }}</a></li>{% endfor %}</ul></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{% if page.url != "/" and page.url != "/404.html" %}<nav class="crumbs wrap" aria-label="面包屑"><a href="/">首页</a>{% if section %}<span aria-hidden="true">/</span><a href="{{ section.url }}">{{ section.name }}</a>{% endif %}<span aria-hidden="true">/</span><span aria-current="page">{{ crumb or title }}</span></nav>{% endif %}
+{{ content | safe }}
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <section aria-label="推广关系披露"><h2>推广关系披露</h2><p>{{ site.disclosure }}</p></section>
+    <section aria-label="使用提醒"><h2>使用提醒</h2><p>{{ site.legal }}</p><p>本站不收集个人数据，不设账号，页面不提交任何信息。付款前检查的勾选状态只保存在你的浏览器里，可以随时清空。</p></section>
+    <nav aria-label="页脚导航"><h2>站点说明</h2><ul><li><a href="/methods/">方法与披露</a></li><li><a href="/corrections/">更正与待核实</a></li><li><a href="/editors/">编辑说明</a></li><li><a href="/about/">运营者与关系</a></li></ul></nav>
+  </div>
+</footer>
+</body>
+</html>

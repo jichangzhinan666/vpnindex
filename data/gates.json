@@ -1,0 +1,11 @@
+[
+  { "id": "G1", "title": "合规结论", "passed": false },
+  { "id": "G2", "title": "推广协议与链接归属", "passed": false },
+  { "id": "G3", "title": "结算页截图", "passed": false },
+  { "id": "G4", "title": "节点名称列表", "passed": false },
+  { "id": "G5", "title": "编辑署名与资质", "passed": false },
+  { "id": "G6", "title": "站名确认", "passed": false },
+  { "id": "G7", "title": "排名依据", "passed": false },
+  { "id": "G8", "title": "独有价值与定位确认", "passed": false },
+  { "id": "G9", "title": "神行加速域名提醒是否照抄", "passed": false }
+]

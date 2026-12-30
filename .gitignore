@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# 以下只留在本机：原始资料、内部审计与核对记录
+source/
+audit/
+reports/
+data/source-fields.json
+data/verified-base.json
+data/evidence.json

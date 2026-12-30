@@ -1,0 +1,26 @@
+---
+layout: page.njk
+permalink: /brands/
+crumb: 品牌库
+title: 机场列表：二十一家资料对照
+description: 机场列表收录二十一家的入门档、节点、线路、付款方式、退款与试用写法，全部来自资料库，按本站编辑排名排列，不代表测速结果。价格以结算页为准，资料没有写明的项目直接标注资料未公布。
+---
+{% import "macros.njk" as m %}
+{% set top = ranking.order | ranked(brands) %}
+<p data-src="N:brands">共 {{ stats.brands }} 家，按<a href="/ranking/">编辑排名</a>排列，依据是编辑的使用经验，没有测试数据。表格显示各家的起步档，点品牌名看完整套餐、条款、测速状态和待确认的项目。想按用量和预算排，请用<a href="/tools/#filter-tool">筛选工具</a>；想并排看，请用<a href="/tools/#compare-tool">品牌对比</a>。</p>
+<h2>起步档对照</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="起步档对照表，可横向滚动"><table class="cmp"><thead><tr><th scope="col">排名</th><th scope="col">品牌</th><th scope="col">付一个月</th><th scope="col">每月流量</th><th scope="col">每 GB</th><th scope="col">大档，付一个月</th><th scope="col">节点（资料）</th><th scope="col">直接可用的付款</th><th scope="col">退款</th><th scope="col">测速截图</th><th scope="col">资料核对</th></tr></thead><tbody>
+{% for r in top %}{% if r.b %}{% set b = r.b %}{% set p = b | firstPlan %}{% set t = b.plans | topPlan %}<tr data-src="R:{{ r.rank }}; L{{ p.line }}; ={{ p.prices.month }}/{{ p.gb }}; L{{ t.line }}; L{{ b.regions.l }}; L{{ b.checked.l }}"><td>{{ r.rank }}</td><th scope="row"><a href="/brands/{{ b.slug }}/">{{ b.name }}</a></th><td>¥{{ p.prices.month }}</td><td>{{ p.traffic }}</td><td>约 ¥{{ (p.prices.month / p.gb) | fixed(3) }}</td><td>{{ t.traffic }}，¥{{ t.prices.month }}</td><td>{{ b.nodes.v }} 个</td><td>{{ b.payments.direct | join("、") }}</td><td>{{ b | refundLabel }}</td><td>{% if snapshots | find("brand", b.name) %}<a href="/snapshots/#{{ b.slug }}">有</a>{% else %}没有{% endif %}</td><td>{{ b.checked.v }}</td></tr>
+{% else %}<tr data-src="R:{{ r.rank }}"><td>{{ r.rank }}</td><th scope="row">{{ r.name }}</th><td colspan="9">资料待补：没有收到价格、流量和条款</td></tr>
+{% endif %}{% endfor %}</tbody></table></div>
+<p class="fine">唯兔云的节假日限时档不当作起步档。价格未计优惠码，以结算页为准。</p>
+<h2>逐家资料</h2>
+<ul class="brand-list">
+{% for r in top %}{% if r.b %}{% set b = r.b %}
+<li>
+  <div class="brand-row"><h3><a href="/brands/{{ b.slug }}/">{{ b.name }}</a></h3><p class="fine">{{ m.relation(b, relations) }}</p></div>
+  <dl class="facts">{{ m.row("线路（资料写法）", b.lineType) }}{{ m.row("协议", b.protocol) }}{{ m.row("支持系统", b.systems) }}{{ m.row("付款方式", b.payments) }}{{ m.row("退款（资料写法）", b.refund) }}{{ m.row("不太适合谁（资料写法）", b.notFit) }}</dl>
+  <p class="promo"><a class="more" href="/brands/{{ b.slug }}/">{{ b.name }}资料解读</a>{{ m.promoLink(b, "") }}</p>
+</li>
+{% endif %}{% endfor %}
+</ul>

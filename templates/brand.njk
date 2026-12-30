@@ -1,0 +1,37 @@
+---
+layout: article.njk
+---
+{% import "macros.njk" as m %}
+{% set b = brands | find("name", brand) %}{% set p = b | firstPlan %}{% set snap = snapshots | find("brand", brand) %}{% set issues = discrepancies | where("brand", brand) %}
+<dl class="facts strip">
+  <div><dt>起步档，一次最低付款</dt><dd data-src="L{{ p.line }}">{{ p.name }}：¥{{ p.prices.month }} 用一个月，{{ p.traffic }}</dd></div>
+  {{ m.row("节点", b.regions) }}{{ m.row("付款方式", b.payments) }}{{ m.row("退款（资料写法）", b.refund) }}
+  <div><dt>资料日期与状态</dt><dd data-src="L{{ b.checked.l }}">核对 {{ b.checked.v }}；{% if issues | kind("open") | length %}有待品牌确认的项目{% else %}没有待确认的项目{% endif %}</dd></div>
+  {% set rk = ranking.order | find("name", brand) %}<div><dt>编辑排名与商业关系</dt><dd data-src="R:{{ rk.rank }}">编辑排名第 {{ rk.rank }} 位（依据编辑使用经验，没有测试数据）。{{ m.relation(b, relations) }}</dd></div>
+</dl>
+{{ content | safe }}
+{% if not ownTables %}
+<h2 id="plans">{{ b.name | gapEnd }}套餐价格与单价</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="{{ b.name | gapEnd }}周期套餐，可横向滚动"><table><thead><tr><th scope="col">套餐</th><th scope="col">每月流量</th><th scope="col">月付</th><th scope="col">季付总价</th><th scope="col">半年付总价</th><th scope="col">年付总价</th><th scope="col">年付折合每月</th><th scope="col">月付每 GB</th></tr></thead><tbody>
+{% for x in b.plans %}<tr data-src="L{{ x.line }}{{ x | extraLine }}; ={{ x.prices.month }}/{{ x.gb }}{% if x.prices.year %}; ={{ x.prices.year }}/12{% endif %}"><td>{{ x.name }}{% if x.limited %}（限时开放）{% endif %}</td><td>{{ x.traffic }}</td><td>¥{{ x.prices.month }}</td>{% for k in ["quarter", "half", "year"] %}<td>{% if x.prices[k] %}¥{{ x.prices[k] }}{% else %}资料未公布{% endif %}</td>{% endfor %}<td>{% if x.prices.year %}约 ¥{{ (x.prices.year / 12) | yuan }}{% else %}资料未公布{% endif %}</td><td>约 ¥{{ (x.prices.month / x.gb) | fixed(3) }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p class="fine">总价要一次付清；“折合每月”只用来比较，不是可以按月支付的价格。没有计入优惠码。{% if b.plans[0].prices.y2 %}两年付与三年付的价格见<a href="/tools/#calc-tool">单价与周期计算</a>。{% endif %}</p>
+{% if b.yearly.length or b.packs.length or b.custom.length %}
+<h2 id="small">小包、流量包与定制</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="{{ b.name | gapEnd }}其他商品，可横向滚动"><table><thead><tr><th scope="col">类型</th><th scope="col">名称</th><th scope="col">资料写法</th></tr></thead><tbody>
+{% for x in b.yearly %}<tr data-src="L{{ x.line }}"><td>年付小包</td><td>{{ x.name }}</td><td>{{ x.raw }}</td></tr>{% endfor %}{% for x in b.packs %}<tr data-src="L{{ x.line }}"><td>流量包</td><td>{{ x.name }}</td><td>{{ x.raw }}</td></tr>{% endfor %}{% for x in b.custom %}<tr data-src="L{{ x.line }}"><td>定制</td><td>{{ x.name }}</td><td>{{ x.raw }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% endif %}
+<h2 id="terms">流量规则、优惠码与客户端</h2>
+<dl class="facts">
+  {% set speed = r/限速|降速|bps/ %}{% for r in b.rules %}{{ m.row("速率（品牌自述，未实测）" if speed.test(r.v) else "流量规则", r) }}{% endfor %}
+  {% if b.coupon and b.coupon.code %}<div><dt>优惠码</dt><dd data-src="L{{ b.coupon.code.l }}; L{{ b.coupon.discount.l }}{% if b.coupon.scope %}; L{{ b.coupon.scope.l }}{% endif %}{% if b.coupon.exclude %}; L{{ b.coupon.exclude.l }}{% endif %}{% if b.coupon.limit %}; L{{ b.coupon.limit.l }}{% endif %}">{{ b.coupon.code.v }}，{{ b.coupon.discount.v }}{% if b.coupon.scope %}。适用：{{ b.coupon.scope.v }}{% endif %}{% if b.coupon.exclude %}。不适用：{{ b.coupon.exclude.v }}{% endif %}{% if b.coupon.limit %}。{{ b.coupon.limit.v }}{% endif %}</dd></div>{% endif %}
+  {{ m.row("线路（资料写法）", b.lineType) }}{{ m.row("协议", b.protocol) }}{{ m.row("各地区节点数", b.regionNodes) }}{{ m.row("倍率", b.rate) }}{{ m.row("设备数", b.devices) }}{{ m.row("支持系统", b.systems) }}{{ m.row("第三方客户端", b.thirdParty) }}{{ m.row("订阅链接", b.subscription) }}{{ m.row("AI 工具（品牌自述，未实测）", b.ai) }}{{ m.row("流媒体（品牌自述，未实测）", b.streaming) }}{{ m.row("试用", b.trial) }}{{ m.row("客服", b.support) }}{{ m.row("客服时间", b.supportTime) }}
+</dl>
+<h2 id="speed">测速资料</h2>
+{% if snap %}{{ m.shotInfo(snap) }}{{ m.readings(snap) }}<p><strong>局限：</strong>{{ snap.limit }}{{ snap.conditions }}。截图与读法见<a href="/snapshots/#{{ snap.id }}">测速快照</a>。</p>
+{% else %}<p>暂无可核实的测速资料。运营者提供的截图里没有{{ (b.name | gap).trimEnd() }}，本站也没有测试过，所以这里不写速度和稳定性的结论。想自己测，方法见<a href="/nodes/">节点怎么比较</a>。</p>{% endif %}
+{% endif %}
+{% if issues | length %}<h2 id="issues">资料矛盾与核实</h2>{% for d in issues %}{{ m.diff(d) }}{% endfor %}{% endif %}
+{% if faq %}<h2 id="faq">{{ b.name | gapEnd }}常见问题</h2>{% for q in faq %}<h3{% if q.a | srcOf %} data-src="{{ q.a | srcOf }}"{% endif %}>{{ q.q }}</h3>{{ q.a | mdText | safe }}{% endfor %}{% endif %}
+{% if compare %}<h2 id="compare">放在一起看</h2>{{ compareWhy | mdText | safe }}<ul>{% for s in compare %}{% set o = brands | find("slug", s) %}{% set op = o | firstPlan %}<li data-src="L{{ op.line }}"><a href="/brands/{{ o.slug }}/">{{ o.name }}</a>：起步档 {{ op.traffic }}，月付 ¥{{ op.prices.month }}；退款{{ o | refundLabel }}</li>{% endfor %}</ul><p><a href="/tools/#compare={{ b.slug }}{% for s in compare %},{{ s }}{% endfor %}">在对比工具里并排查看</a></p>{% endif %}

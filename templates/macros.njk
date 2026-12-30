@@ -1,0 +1,13 @@
+{% macro row(label, f) %}<div><dt>{{ label }}</dt><dd{% if f and f.l %} data-src="L{{ f.l }}{% if f.l2 %}-{{ f.l2 }}{% endif %}"{% endif %}>{% if f and f.v %}{{ f.v }}{% else %}资料未公布{% endif %}</dd></div>{% endmacro %}
+
+{% macro promoLink(b, cls) %}<a class="{{ cls }}" href="{{ b.link | safe }}" rel="sponsored nofollow noopener" target="_blank">前往{{ b.name | gap }}结算页</a><span class="tag">推广链接</span>{% endmacro %}
+
+{% macro relation(b, relations) %}{% if b.name in relations.owned %}{{ relations.ownedText }}{% else %}{{ relations.affiliate }}{% endif %}{% endmacro %}
+
+{% macro readings(s) %}<div class="table-wrap" tabindex="0" role="region" aria-label="{{ s.brand }}读数"><table>{% if s.kind == "bandwidth" %}<thead><tr><th scope="col">地区</th><th scope="col">下载 Mbps</th><th scope="col">上传 Mbps</th><th scope="col">测速延迟 ms</th></tr></thead><tbody>{% for r in s.rows %}<tr data-src="S:{{ s.id }}"><td>{{ r[0] }}</td><td>{{ r[1] | fixed(2) }}</td><td>{{ r[2] | fixed(2) }}</td><td>{{ r[3] | fixed(2) }}</td></tr>{% endfor %}</tbody>{% else %}<thead><tr><th scope="col">地区</th><th scope="col">平均延迟 ms</th><th scope="col">最低–最高 ms</th><th scope="col">响应 / 总数</th></tr></thead><tbody>{% for r in s.rows %}<tr data-src="S:{{ s.id }}"><td>{{ r[0] }}</td>{% if r[1] %}<td>{{ r[1] | fixed(2) }}</td><td>{{ r[2] }}</td>{% else %}<td colspan="2"><span class="tag warn">该次测试未响应</span></td>{% endif %}<td>{{ r[3] }}</td></tr>{% endfor %}</tbody>{% endif %}</table></div>{% endmacro %}
+
+{% macro shot(s) %}<figure><a href="/assets/snapshots/{{ s.id }}-full.webp"><img src="/assets/snapshots/{{ s.id }}.webp" width="1200" height="713" loading="lazy" decoding="async" alt="{% if s.kind == "bandwidth" %}{{ s.brand }}测速截图：{{ s.tool }}，香港、台湾、日本、新加坡、美国五个地区的下载、上传与测速延迟{% else %}{{ s.brand }}测速截图：客户端节点延迟，五个地区共 {{ s.total }} 个节点，{{ s.ok }} 个有响应{% endif %}"></a><figcaption>{{ s.owner }}。点击图片看原尺寸</figcaption></figure>{% endmacro %}
+
+{% macro shotInfo(s) %}<p data-src="S:{{ s.id }}"><span class="tag">截图快照</span>{{ s.metric }}，工具：{{ s.tool }}，整理日期 {{ s.compiled }}。{% if s.total %}共 {{ s.total }} 个节点，{{ s.ok }} 个有响应，{{ s.miss }} 个该次测试未响应。{% endif %}</p>{% endmacro %}
+
+{% macro diff(d) %}<section class="diff" data-src="{{ d.src }}; META"><h3>{{ d.brand }}：{{ d.topic }}<span class="tag{{ ' warn' if d.kind == 'open' }}">{{ "待品牌确认" if d.kind == "open" else "已有答案" }}</span></h3><p class="fine">写法一：{{ d.a }}</p><p class="fine">写法二：{{ d.b }}</p><p><b>{{ "目前能确定的：" if d.kind == "open" else "答案：" }}</b>{{ d.answer }}</p>{% if d.need %}<p><b>还缺：</b>{{ d.need }}</p>{% endif %}<p class="fine">处理依据：{{ d.src | basis }}　核实日期：<time datetime="{{ d.decided }}">{{ d.decided }}</time></p></section>{% endmacro %}

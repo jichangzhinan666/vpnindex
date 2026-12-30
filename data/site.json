@@ -1,0 +1,25 @@
+{
+  "name": "VPN",
+  "nameStatus": "占位，待 G6 确认",
+  "tagline": "机场资料解读",
+  "url": "https://vpnindex.blog",
+  "lang": "zh-Hans",
+  "released": false,
+  "publishedDate": null,
+  "updated": "2026-12-30",
+  "checked": "2026-12-09",
+  "checkedWuyou": "2026-12-13",
+  "sourceUpdated": "2026-12-23",
+  "snapshotDate": "2026-12-27",
+  "author": "编辑部",
+  "disclosure": "本站是部分机场链接的推广方。读者通过推广链接购买时，本站可能获得佣金，但不会因此向读者加收费用。读者支付的价格以结算页为准。佣金不影响本站的筛选、计算与判断。",
+  "legal": "请自行了解并遵守当地规定，必要时咨询律师。",
+  "nav": [
+    { "label": "指南", "url": "/guides/" },
+    { "label": "工具", "url": "/tools/" },
+    { "label": "品牌库", "url": "/brands/" },
+    { "label": "测速快照", "url": "/snapshots/" },
+    { "label": "更正", "url": "/corrections/" },
+    { "label": "方法", "url": "/methods/" }
+  ]
+}

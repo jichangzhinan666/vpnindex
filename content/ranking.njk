@@ -1,0 +1,17 @@
+---
+layout: page.njk
+permalink: /ranking/
+crumb: 机场排名
+# 首页已经列出完整排名，这一页只作对照，不单独索引，避免两页竞争
+noindex: true
+title: 机场排名：二十一家编辑推荐顺序
+description: 机场排名列出本站编辑推荐的二十一家顺序，并附上起步档价格、每月流量、每 GB 单价、退款写法和不太适合谁。顺序依据编辑使用经验，没有测试数据；上榜品牌的推广关系在页内写明，价格以结算页为准。
+---
+{% set top = ranking.order | ranked(brands) %}
+<p data-src="E:ranking">顺序依据编辑的使用经验，更新于 {{ ranking.date }}。没有评分，也没有测试数据；它不代表测速结果，也不是按价格高低排的。个人经验会受地区、网络和使用时间影响，你的结果可能不同。</p>
+<p data-src="R:20">二十一家都是推广合作，读者购买后本站可能获得佣金，请把这一点计入判断。想按价格重排，请用<a href="/tools/#filter-tool">筛选工具</a>。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="机场排名对照表，可横向滚动"><table class="cmp"><thead><tr><th scope="col">排名</th><th scope="col">品牌</th><th scope="col">付一个月</th><th scope="col">每月流量</th><th scope="col">每 GB</th><th scope="col">退款</th><th scope="col">不太适合谁（资料写法）</th></tr></thead><tbody>
+{% for r in top %}{% if r.b %}{% set p = r.b | firstPlan %}<tr data-src="R:{{ r.rank }}; L{{ p.line }}; ={{ p.prices.month }}/{{ p.gb }}"><td>{{ r.rank }}</td><th scope="row"><a href="/brands/{{ r.b.slug }}/">{{ r.name }}</a></th><td>¥{{ p.prices.month }}</td><td>{{ p.traffic }}</td><td>约 ¥{{ (p.prices.month / p.gb) | fixed(3) }}</td><td>{{ r.b | refundLabel }}</td><td class="wide" {% if r.b.notFit %} data-src="L{{ r.b.notFit.l }}"{% endif %}>{{ r.b.notFit.v if r.b.notFit else "资料未公布" }}</td></tr>
+{% else %}<tr data-src="R:{{ r.rank }}"><td>{{ r.rank }}</td><th scope="row">{{ r.name }}</th><td colspan="5">资料待补：没有收到价格、流量和条款</td></tr>
+{% endif %}{% endfor %}</tbody></table></div>
+<p class="fine">价格是各家起步档，未计优惠码，以结算页为准。</p>
