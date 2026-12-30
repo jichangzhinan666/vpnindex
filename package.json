@@ -13,6 +13,7 @@
                     "site":  "eleventy --quiet",
                     "build":  "npm run data \u0026\u0026 npm run images \u0026\u0026 npm run site",
                     "check":  "node scripts/check_all.mjs",
-                    "preview":  "node scripts/serve.mjs"
+                    "preview":  "node scripts/serve.mjs",
+                    "readme":  "node scripts/build_readme.mjs"
                 }
 }
